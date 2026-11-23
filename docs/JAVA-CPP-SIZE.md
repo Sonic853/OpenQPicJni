@@ -21,6 +21,6 @@
 
 ## 选择依据
 
-- **保真**：C++ 对照稳定版，在 [ARM32 与 x86 各 177 项观测](../native-recovered/VERIFICATION.md) 中，已知差异仅为少数写后 JPEG 的方向条目填充字节。它还保留了 Java 替代类没有的两个额外 JNI 导出。
+- **保真**：C++ 对照稳定版，在 [ARM32 与 x86 各 177 项观测](../native-src/VERIFICATION.md) 中，已知差异仅为少数写后 JPEG 的方向条目填充字节。它还保留了 Java 替代类没有的两个额外 JNI 导出。
 - **体积与维护**：Java 无需随包分发这个库的 ABI 二进制，GIF 使用系统 `Movie`，也不需要为此库维护 NDK 构建。但相同的公开签名不保证行为相同。例如 `fuCopyFD` 在 Java 版会回卷、截断目标并恢复偏移，C++ 版从两个 fd 的当前位置复制；EXIF 写回和扫描计数也有差别。
 - **速度**：同一套实现后来在 ARM64、ARM32 Android 模拟器上做了[速度实测](JAVA-CPP-SPEED.md)，分别计时 GIF、EXIF、目录扫描和文件复制。上表只表示体积。

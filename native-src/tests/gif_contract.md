@@ -31,7 +31,7 @@
 
 ## 验证
 
-在 `native-recovered/` 下，C++ 用例可以独立编译、运行：
+在 `native-src/` 下，C++ 用例可以独立编译、运行：
 
 ```sh
 c++ -std=c++17 -O2 tests/gif_codec_test.cpp -o /tmp/gif_codec_test
@@ -65,7 +65,7 @@ java -Xcheck:jni --add-opens java.base/java.io=ALL-UNNAMED \
 
 ### arm64 发布库的加载与像素验证
 
-[`android_gif_smoke.cpp`](android_gif_smoke.cpp) 动态链接**实际发布的 SO**，在 fd 关闭后调用其 GIF 解码、绘制等导出，并校验每个像素和数组尾哨兵。它只模拟 `int[]` 的三个 JNI 访问器，不依赖 ART。以下为 POSIX shell 示例：从 `native-recovered/` 运行，先按上面的 ImageIO 命令生成 `$t/image.gif` 和 `$t/source.rgb`，并用 r28+ 构建 arm64 库。
+[`android_gif_smoke.cpp`](android_gif_smoke.cpp) 动态链接**实际发布的 SO**，在 fd 关闭后调用其 GIF 解码、绘制等导出，并校验每个像素和数组尾哨兵。它只模拟 `int[]` 的三个 JNI 访问器，不依赖 ART。以下为 POSIX shell 示例：从 `native-src/` 运行，先按上面的 ImageIO 命令生成 `$t/image.gif` 和 `$t/source.rgb`，并用 r28+ 构建 arm64 库。
 
 ```sh
 bin="$ANDROID_NDK_HOME/toolchains/llvm/prebuilt/linux-x86_64/bin"

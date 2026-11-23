@@ -4,21 +4,21 @@
 
 ## 构建与发布
 
-在含 `docs/` 和 `native-recovered/` 的 OpenPic 工程根执行，只需 Python 3.8+ 标准库：
+在含 `docs/` 和 `native-src/` 的仓库或源码包根目录执行，只需 Python 3.8+ 标准库：
 
 ```sh
-python native-recovered/exact/rebuild.py
+python native-src/exact/rebuild.py
 ```
 
-输出为 `native-recovered/exact/build/{x86,armeabi}/libqpicjni156.so`，各自的 `coverage.json` 给出 SHA-256、指令数和逐 section / 文件间隙覆盖。`--abi x86` 或 `--abi armeabi` 可单独构建；`--docs DIR` 可指定下述便携分析目录。构建不需要 APK、原 SO、Ghidra、NDK 或网络。
+输出为 `native-src/exact/build/{x86,armeabi}/libqpicjni156.so`，各自的 `coverage.json` 给出 SHA-256、指令数和逐 section / 文件间隙覆盖。`--abi x86` 或 `--abi armeabi` 可单独构建；`--docs DIR` 可指定下述便携分析目录。构建不需要 APK、原 SO、Ghidra、NDK 或网络。
 
 如需带离工作区，运行：
 
 ```sh
-python native-recovered/exact/bundle.py
+python native-src/exact/bundle.py
 ```
 
-这会生成 **`native-recovered/exact/build/openpic-exact-sources.zip`**。脚本在空临时目录解包，仅凭包内输入重新运行构建、回读两份产物验证固定 SHA，成功才发布 ZIP。解压后从包根执行上面同一条构建命令。归档内没有 SO；工作树中也无需再维护一份反汇编副本。
+这会生成 **`native-src/exact/build/openpic-exact-sources.zip`**。脚本在空临时目录解包，仅凭包内输入重新运行构建、回读两份产物验证固定 SHA，成功才发布 ZIP。解压后从包根执行上面同一条构建命令。归档内没有 SO；工作树中也无需再维护一份反汇编副本。
 
 ## 实测覆盖
 
@@ -58,7 +58,7 @@ python native-recovered/exact/bundle.py
 从工程根执行，参数目录须含 `x86/libqpicjni156.so`、`armeabi/libqpicjni156.so`：
 
 ```sh
-python native-recovered/exact/capture.py ../analysis/extracted/lib --check
+python native-src/exact/capture.py ../analysis/extracted/lib --check
 ```
 
 `capture.py` 先核固定原件 SHA；对**每个指令行和每张重组表**直接比对原文件对应字节；只允许从未覆盖区间提取补证。最后验证全文件逐字节相等，并比较重新生成的四个补证文本与 `sources/`。取证结果写在 `build/captured/`，不改发布输入。常规构建不调用这个脚本。

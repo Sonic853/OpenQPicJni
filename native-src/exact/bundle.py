@@ -10,16 +10,17 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 sys.dont_write_bytecode = True
 import rebuild as r
 
+EXACT_DIR = r.HERE.relative_to(r.HERE.parents[1])  # same layout in the repo and the extracted kit
+
 
 def members(docs):
-    exact = "native-recovered/exact/"
     native = "docs/analysis/native/"
     for name in ("README.md", "rebuild.py", "capture.py", "bundle.py"):
-        yield exact + name, r.HERE / name
+        yield (EXACT_DIR / name).as_posix(), r.HERE / name
     for abi, (suffix, *_) in r.TARGETS.items():
         for ext in ("layout.json", "ranges.tsv"):
             name = f"sources/{abi}.{ext}"
-            yield exact + name, r.HERE / name
+            yield (EXACT_DIR / name).as_posix(), r.HERE / name
         name = f"elf-{abi}.json"
         yield native + name, docs / name
         gh = f"ghidra-{suffix}-final"
@@ -47,7 +48,7 @@ def main():
                 z.writestr(entry, path.read_bytes(), compress_type=ZIP_DEFLATED)
         with ZipFile(archive) as z:
             z.extractall(stage)
-        project = stage / "native-recovered" / "exact"
+        project = stage / EXACT_DIR
         subprocess.run([sys.executable, "-I", "-B", str(project / "rebuild.py")], cwd=stage, check=True)
         for abi, (_, _, _, digest) in r.TARGETS.items():
             r.check(r.sha((project / "build" / abi / r.LIB).read_bytes()) == digest,

@@ -12,19 +12,23 @@
 | NDK r28c，CMake/Ninja Release、静态 libc++ | 3 × `0x4000` | `0x50000` | 仅核对 ELF 和导出 |
 | NDK r16b，ndk-build release | 2 × `0x4000` | `0x58000` | 16 KB 通过（使用镜像自带的 `libstdc++.so`） |
 
-- **实际加载**：r28c 的 `build/libs/arm64-v8a/libqpicjni156.so` 为 290,432 字节，SHA-256 `30debd70807d87bf718b05eba6dcd864b6c47aca2ece93eb9b91162fcd1dedf0`。在 QEMU AArch64、[AOSP 6.6.66 的 16 KB 内核](https://android.googlesource.com/kernel/prebuilts/6.6/arm64/+/6104d37087c872b8183f8483ba32e3bc165d3517/16k/)中，使用 Android 15 `google_apis_ps16k` API 35 镜像（r05，build `12960925`）的 `linker64` 和 Bionic 实际装载了这份库。内核 `AT_PAGESZ` 与进程 `sysconf(_SC_PAGESIZE)` 都是 16384。换用同版本的 4 KB 内核，同一份 SO 也通过加载和像素对照，报告 4096。
+- **实际加载**：优化验证时的 r28c 样本为 290,432 字节，SHA-256 `30debd70807d87bf718b05eba6dcd864b6c47aca2ece93eb9b91162fcd1dedf0`。在 QEMU AArch64、[AOSP 6.6.66 的 16 KB 内核](https://android.googlesource.com/kernel/prebuilts/6.6/arm64/+/6104d37087c872b8183f8483ba32e3bc165d3517/16k/)中，使用 Android 15 `google_apis_ps16k` API 35 镜像（r05，build `12960925`）的 `linker64` 和 Bionic 实际装载了这份库。内核 `AT_PAGESZ` 与进程 `sysconf(_SC_PAGESIZE)` 都是 16384。换用同版本的 4 KB 内核，同一份 SO 也通过加载和像素对照，报告 4096。
 - **绘制**：[原生探针](tests/android_gif_smoke.cpp)调用发布库的 GIF 打开、解码和 `gifDrawFrame2` 等导出，以两个通道顺序、采样 1/2/4/8 对照 JDK ImageIO 编码前的 RGB：`PASS (53040 pixels, kernel page size 16384 bytes)`。`int[]` 访问由三个 JNI 测试回调提供。独立 C++ 用例也在该内核及 Windows x64 通过，覆盖交错、处置、裁切、越表索引、透明和带 padding 的非对齐 stride。[复跑命令](tests/gif_contract.md#arm64-发布库的加载与像素验证)
 - **优化量**：r28c 生成的 AArch64 行处理代码只在所选行计算 `y / sample`，两个列循环回边内都没有除法；原尺寸、不透明、256 色时省掉逐像素透明和越表检查。全局色表每图最多缓存 1 KiB。AArch64 的 `Frame` 由 72 降至 48 字节，262,144 帧时有效记录少 6 MiB；这是结构大小差值。尚无 arm64 真机帧耗时或 RSS 的 A/B 测量。
 - **APK**：`build/apk/OpenPic-recovered-arm64-debug.apk` 的三份库均与此次构建逐字节一致。arm64 条目未压缩，ZIP 数据起点 `0x24c000`；Build Tools 36.0.0 的 `zipalign -c -P 16 4` 和 `apksigner verify` 均通过。
 - **旧 ABI 回归**：r16b 构建 `armeabi`、`x86` 各保留 34 个 JNI 导出。此次在 ARM32 ART 重跑全部 177 项：174 项原样相同、3 项仅 EXIF Orientation 填充不同、0 项其他差异。优化前的双 ABI 完整记录见下。arm64 的完整 ART/真实 `Bitmap` 对照仍待同类设备运行。
 
-以上 `build/` 路径均相对于 `native-recovered/`；本机构建清单为 `build/build-manifest.json`，运行记录在 `build/verification/`（`arm64-16k.log`、`arm64-4k.log`、`arm64-16k-r16.log`、`armeabi-regression.json`）。
+以上 `build/` 路径均相对于 `native-src/`；本机构建清单为 `build/build-manifest.json`，运行记录在 `build/verification/`（`arm64-16k.log`、`arm64-4k.log`、`arm64-16k-r16.log`、`armeabi-regression.json`）。
+
+目录更名后，用相同 NDK 重新构建了三个 ABI。将各 SO 与更名前调试 APK 中的对应条目逐字节比较，差异均仅为 `.note.gnu.build-id` 中的 20 字节；核对新产物的 SHA-256 请使用本次构建清单。
 
 ## 初版交付物
 
-- [独立源码包](../dist/native-recovered/qpicjni156-sources.zip)：C++、NDK/CMake 构建文件、JNI 对照探针、两种架构的逐函数汇编/伪代码、精确重组材料及验证记录。解包后可用 `python native-recovered/build_android.py --ndk <r16b>` 编译 JNI，或 `python native-recovered/exact/rebuild.py` 重组原 ELF。
-- C++ 编译产物：[armeabi](../dist/native-recovered/libs/armeabi/libqpicjni156.so) · [x86](../dist/native-recovered/libs/x86/libqpicjni156.so) · [由同一源码移植的 arm64-v8a](../dist/native-recovered/libs/arm64-v8a/libqpicjni156.so)。NDK `16.1.4479499`，目标 API 23；[构建清单](../dist/native-recovered/build-manifest.json)含每个产物的完整符号列表与哈希。
-- [包含两份重建 32 位库的调试 APK](../dist/native-recovered/OpenPic-recovered-debug.apk)：SHA-256 `61ad5dca466f8d6d05050150dae702554174dd094e1c7ce7357e04778b23ccaf`。已验证调试签名、ZIP 对齐和每个原有条目的内容。
+以下文件名相对于完整 OpenPic 工程的冻结发布目录 `dist/native-recovered/`。初版源码包使用包内 README 的命令；当前独立仓库的入口见[构建说明](README.md#编译使用)。
+
+- `qpicjni156-sources.zip`：C++、NDK/CMake 构建文件、JNI 对照探针、两种架构的逐函数汇编/伪代码、精确重组材料及验证记录。当前版本可用 `python native-src/bundle_sources.py` 生成。
+- `libs/{armeabi,x86,arm64-v8a}/libqpicjni156.so`：NDK `16.1.4479499`，目标 API 23；`build-manifest.json` 含每个产物的完整符号列表与哈希。
+- `OpenPic-recovered-debug.apk`：包含两份重建 32 位库，SHA-256 `61ad5dca466f8d6d05050150dae702554174dd094e1c7ce7357e04778b23ccaf`。已验证调试签名、ZIP 对齐和每个原有条目的内容。
 
 ## 双 ABI 实测
 

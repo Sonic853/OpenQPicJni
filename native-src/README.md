@@ -15,24 +15,24 @@
 
 ```powershell
 $arm64 = "$env:ANDROID_HOME\ndk\28.2.13676358"
-python native-recovered/build_android.py --abis arm64-v8a --ndk "$arm64"
+python native-src/build_android.py --abis arm64-v8a --ndk "$arm64"
 
 # 同时生成三个 ABI；按实际安装位置设置两个 NDK 目录
 $legacy = "$env:ANDROID_HOME\ndk\16.1.4479499"
-python native-recovered/build_android.py --abis armeabi x86 arm64-v8a --ndk "$legacy" --arm64-ndk "$arm64"
+python native-src/build_android.py --abis armeabi x86 arm64-v8a --ndk "$legacy" --arm64-ndk "$arm64"
 ```
 
-产物位于 `native-recovered/build/libs/<ABI>/libqpicjni156.so`。脚本核对 ELF 位数、机器类型和 34 个 `Java_*` 函数的导出集合；arm64 还检查每个 `PT_LOAD` 的 16 KB 对齐及 `GNU_RELRO` 和可写数据的分界。`build/build-manifest.json` 按 ABI 记录 NDK 版本、SHA-256、导出名及 arm64 页面布局。三个 ABI 的目标均为 API 23，静态链接 libc++。`CMakeLists.txt` 的 Android arm64 构建使用相同的页面参数。
+产物位于 `native-src/build/libs/<ABI>/libqpicjni156.so`。脚本核对 ELF 位数、机器类型和 34 个 `Java_*` 函数的导出集合；arm64 还检查每个 `PT_LOAD` 的 16 KB 对齐及 `GNU_RELRO` 和可写数据的分界。`build/build-manifest.json` 按 ABI 记录 NDK 版本、SHA-256、导出名及 arm64 页面布局。三个 ABI 的目标均为 API 23，静态链接 libc++。`CMakeLists.txt` 的 Android arm64 构建使用相同的页面参数。
 
 ### 打包调试 APK
 
 独立仓库只提供库源码。若有完整应用的 unsigned APK、调试签名和 Build Tools 35.0.0+，用上一步的三个 ABI 产物执行：
 
 ```powershell
-python native-recovered/package_apk.py --include-arm64 `
+python native-src/package_apk.py --include-arm64 `
   --unsigned 'C:\path\to\OpenPic-unsigned.apk' --keystore 'C:\path\to\debug.keystore' `
-  --libs native-recovered/build/libs --build-tools "$env:ANDROID_HOME\build-tools\36.0.0" `
-  --java "$env:JAVA_HOME\bin\java.exe" --out native-recovered/build/apk/OpenPic-recovered-arm64-debug.apk
+  --libs native-src/build/libs --build-tools "$env:ANDROID_HOME\build-tools\36.0.0" `
+  --java "$env:JAVA_HOME\bin\java.exe" --out native-src/build/apk/OpenPic-recovered-arm64-debug.apk
 ```
 
 `--include-arm64` 加入或替换未压缩的 `lib/arm64-v8a/libqpicjni156.so`，在签名前做 ZIP 对齐，签名后运行 `apksigner verify`、`zipalign -c -P 16 4` 并逐项核对内容。单独编译 arm64 不会改变 APK。默认打包方式和完整应用的 `:app:assembleRecoveredDebug` 仍只替换 `armeabi`、`x86`；常规 `assembleDebug` 用于原 SO 保真包。
@@ -53,13 +53,13 @@ python native-recovered/package_apk.py --include-arm64 `
 使用能运行对应原 ABI 的测试设备或模拟器。探针通过 ART 在两个独立进程中分别加载原库和候选库；自动生成 JPEG/GIF、构造小目录并在运行后删除测试目录，无需安装应用。需要 JDK、Android SDK 的 `android.jar` / build-tools (`d8.jar`) / ADB 和 Python 3.10+：
 
 ```powershell
-python native-recovered/exact/rebuild.py --abi x86
-python native-recovered/tests/compare_android.py --serial emulator-5554 `
-  --reference native-recovered/exact/build/x86/libqpicjni156.so `
-  --candidate native-recovered/build/libs/x86/libqpicjni156.so `
+python native-src/exact/rebuild.py --abi x86
+python native-src/tests/compare_android.py --serial emulator-5554 `
+  --reference native-src/exact/build/x86/libqpicjni156.so `
+  --candidate native-src/build/libs/x86/libqpicjni156.so `
   --out build/qpic-runtime-x86.json
 ```
 
-`--serial` 应替换成自己的设备序列号。`tests/fixtures.py` 自包含，无需 Pillow。Java 声明来自 `reference/java/com/alensw/jni/JniUtils.java`；每次运行记录样本 SHA、设备指纹、两份 ELF SHA 和逐项输出。`python -m unittest discover -s native-recovered -p "test_*.py"` 运行 Python 规格与 ELF 布局回归用例。
+`--serial` 应替换成自己的设备序列号。`tests/fixtures.py` 自包含，无需 Pillow。Java 声明来自 `reference/java/com/alensw/jni/JniUtils.java`；每次运行记录样本 SHA、设备指纹、两份 ELF SHA 和逐项输出。`python -m unittest discover -s native-src -p "test_*.py"` 运行 Python 规格与 ELF 布局回归用例。
 
 如需验证新 arm64 移植版，可用 `--arm64-port --reference-serial <ARM32设备> --serial <ARM64设备>`，分别指定 `--reference` 为稳定版 `armeabi` 原库、`--candidate` 为源码编译的 `arm64-v8a` 库。

@@ -64,10 +64,10 @@ ARM32（`armeabi` 重建库）的毫秒数，单元格为 **P50 / P95**。仅在
 git clone https://github.com/jason840709/QuickPic-Gallery-Mod-2 $env:TEMP\qpic-java
 git -C $env:TEMP\qpic-java checkout 401413b89c3c32aa2b9b86846e642461df9fdd79
 $work = "$env:TEMP\qpic-speed-build"  # 构建时应为尚不存在的目录
-python native-recovered/tests/perf/bench.py build --work $work `
+python native-src/tests/perf/bench.py build --work $work `
   --java-src "$env:TEMP\qpic-java\src" --libs "..\OpenPic\dist\native-recovered\libs"
-python native-recovered/tests/perf/bench.py run --work $work --serial <adb序列号> --out speed.json
-python native-recovered/tests/perf/bench.py run --work $work --serial <同一序列号> --first cpp --out speed-repeat.json
+python native-src/tests/perf/bench.py run --work $work --serial <adb序列号> --out speed.json
+python native-src/tests/perf/bench.py run --work $work --serial <同一序列号> --first cpp --out speed-repeat.json
 ```
 
-[设备端计时与校验](../native-recovered/tests/perf/Bench.java) · [构建、交错运行与统计](../native-recovered/tests/perf/bench.py)
+[设备端计时与校验](../native-src/tests/perf/Bench.java) · [构建、交错运行与统计](../native-src/tests/perf/bench.py)

@@ -1,6 +1,6 @@
 # libqpicjni156.so：ARM / x86 详细静态分析与有限源码恢复
 
-> 本文是前期静态分析记录。后续已完成 34 个 JNI 入口的可编译实现、两份 ELF 的逐字节重组和 Android 双 ABI 运行对照；见[本次交付与实测结果](../../../native-recovered/VERIFICATION.md)。以下“未重写 / 未运行”描述的是当时的状态。
+> 本文是前期静态分析记录。后续已完成 34 个 JNI 入口的可编译实现、两份 ELF 的逐字节重组和 Android 双 ABI 运行对照；见[本次交付与实测结果](../../../native-src/VERIFICATION.md)。以下“未重写 / 未运行”描述的是当时的状态。
 
 ## 1. 结论
 
@@ -223,7 +223,7 @@ x86 该符号跨度 302 字节、指令体 291 字节；差值是 ELF VA `0x496a
 
 ## 10. 已恢复的独立规格与未完成项
 
-`OpenPic/native-recovered/` 提供可读 Python 规格：扩展名四字节键/首项优先、隐藏名过滤、EXIF 角度映射、GIF 模式 LZW。
+[本仓库的 `native-src/`](../../../native-src/) 提供可读 Python 规格：扩展名四字节键/首项优先、隐藏名过滤、EXIF 角度映射、GIF 模式 LZW。
 16 个用例涵盖固定 GIF 字节、KwKwK、字典增宽至 12 位、跨子块 bit 保持、Clear、分段输出、长度边界和 ABI char 差异。
 已通过真实 Android Studio MCP 的 Gradle `check` 调用运行；没有装载、模拟或执行原 SO，也没有把规格悄然替换进 APK。
 对非法/截断输入做了更严格的有界处理，完整 GIF 容器/画布合成、JNI、FD 系统调用和 JPEG/EXIF 写回**未重写**。
