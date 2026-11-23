@@ -1,0 +1,241 @@
+region	file_offset	length	encoding	value
+.interp	0x0134	19	cstring	"/system/bin/linker"
+<file-gap>	0x0147	1	zero	-
+<file-gap>	0x212d	3	zero	-
+.plt	0x2930	20	hex	04e02de504e09fe50ee08fe008f0bee524660000
+<file-gap>	0x2af4	4	zero	-
+.text	0x2b04	32	hex	fc640000000050e308402de90880bd0830ff2fe10880bde80010a0e10c209fe5
+.text	0x2b24	24	hex	0c009fe502208fe000008fe083ffffead0640000d4ffffff
+.text	0x2c32	2	zero	-
+.text	0x2ca8	12	hex	e6f2ffffffd90000dcf2ffff
+.text	0x2d94	4	hex	ff7f0000
+.text	0x2dd0	10	hex	0511070d110511070d00
+.text	0x2f04	4	hex	5a4d0000
+.text	0x31a4	32	hex	0c6000003a4c00004d4d00004949000069870000258800000102000002020000
+.text	0x3204	10	hex	051e080d1e051e121900
+.text	0x345e	22	hex	c0460102000069870000020200002588000005a00000
+.text	0x35e8	24	hex	7a4700004d4d000049490000e8460000e6460000e4460000
+.text	0x37d2	14	hex	c04610590000e845000000000000
+.text	0x37f0	8	hex	042e2e2e2e042128
+.text	0x3852	14	hex	c046c046c0460000000000000000
+.text	0x391a	18	hex	c046b4560000e4efffff141000001c100000
+.text	0x39b0	4	hex	c8420000
+.text	0x3a2a	2	zero	-
+.text	0x3a3c	12	hex	06080a0c1d1d1d1d1d191b00
+.text	0x3a7c	4	hex	ca410000
+.text	0x3c1a	2	zero	-
+.text	0x3ce4	4	hex	f4520000
+.text	0x441a	14	hex	c046653b0000a84d00009c4d0000
+.text	0x448a	2	zero	-
+.text	0x456a	26	hex	c046844a000084fbffff03040000af370000753700007c040000
+.text	0x4a7e	2	zero	-
+.text	0x4aec	8	hex	44400000ce320000
+.text	0x4c82	14	hex	c0466a3200006832000044400000
+.text	0x4df4	4	hex	48400000
+.text	0x4fa4	8	hex	3e060f0417204100
+.text	0x52da	30	hex	c046282a0000863c0000883c00008a3c00001a2a0000242a0000312a0000
+.text	0x53e2	2	zero	-
+.text	0x54aa	14	hex	c0462a3b0000043b0000b83a0000
+.text	0x566e	2	zero	-
+.text	0x58c6	14	hex	c0468a2500007425000066250000
+.text	0x5a38	32	hex	dc23000004360000d0ffffffd2230000cd230000d4ffffffc6230000d8ffffff
+.text	0x5a58	32	hex	b5230000dcffffffae230000ab230000b1230000e0fffffffb030000c0ffffff
+.text	0x5a78	4	hex	bcffffff
+.text	0x5a96	10	hex	c046b0340000aa340000
+.text	0x5ac0	8	hex	903400008c340000
+.text	0x5b52	2	zero	-
+.text	0x5ba4	8	hex	fd030000ec210000
+.text	0x5c00	4	hex	8c330000
+.text	0x5c16	2	hex	c046
+.text	0x5c8a	14	hex	c046000050e30000e0133a0200ea
+.text	0x5caa	2	hex	c046
+.text	0x5d36	18	hex	c046000050e30201e0c30201a0b30e0200ea
+.text	0x5d5a	2	hex	c046
+.text	0x650c	8	hex	06e085e138ffffea
+.text	0x65f2	2	zero	-
+.text	0x66a4	12	hex	b6280000b4280000b2280000
+.text	0x6744	12	hex	9c2800007e28000080280000
+.text	0x68a6	6	hex	c04624fcffff
+.text	0x6990	6	hex	050311030300
+.text	0x69da	6	hex	050311030300
+.text	0x6a82	6	hex	c046c4fdffff
+.text	0x6d02	6	hex	c04668220000
+.text	0x6d3c	6	hex	031d812b5700
+.text	0x7088	12	hex	fff712fc109b12b01847c046
+.text	0x70b4	12	hex	fff72dfc109b12b01847c046
+.text	0x70e0	12	hex	fff739fc109b12b01847c046
+.text	0x710c	12	hex	fff7f7fb109b12b01847c046
+.text	0x7138	12	hex	fff76efc109b12b01847c046
+.text	0x7476	2	hex	c046
+.text	0x7480	4	hex	d8b4ffff
+.text	0x7486	2	hex	c046
+.text	0x7490	4	hex	d4b4ffff
+.text	0x7496	2	hex	c046
+.text	0x74a0	4	hex	d0b4ffff
+.text	0x74a6	2	hex	c046
+.text	0x74b0	4	hex	ccb4ffff
+.text	0x74b6	2	hex	c046
+.text	0x74c0	4	hex	c8b4ffff
+.text	0x74c6	2	hex	c046
+.text	0x74d0	4	hex	c4b4ffff
+.text	0x74d6	2	hex	c046
+.text	0x74e0	4	hex	c0b4ffff
+.text	0x74e6	2	hex	c046
+.text	0x74f0	4	hex	bcb4ffff
+.text	0x74f6	2	hex	c046
+.text	0x7500	4	hex	b8b4ffff
+.text	0x7506	2	hex	c046
+.text	0x7510	4	hex	b4b4ffff
+.text	0x7516	2	hex	c046
+.text	0x7520	4	hex	b0b4ffff
+.text	0x7526	2	hex	c046
+.text	0x7530	4	hex	acb4ffff
+.text	0x7536	2	hex	c046
+.text	0x7540	4	hex	f4eaffff
+.text	0x7546	2	hex	c046
+.text	0x7550	4	hex	2ceeffff
+.text	0x7556	2	hex	c046
+.text	0x7560	4	hex	fceaffff
+.text	0x7566	2	hex	c046
+.text	0x7570	4	hex	78b4ffff
+.text	0x7576	2	hex	c046
+.text	0x7580	4	hex	74b4ffff
+.text	0x7586	2	hex	c046
+.text	0x7590	4	hex	70b4ffff
+.text	0x7596	2	hex	c046
+.text	0x75a0	4	hex	6cb4ffff
+.text	0x75a6	2	hex	c046
+.text	0x75b0	4	hex	68b4ffff
+.text	0x75b6	2	hex	c046
+.text	0x75c0	4	hex	64b4ffff
+.text	0x75c6	2	hex	c046
+.text	0x75d0	4	hex	60b4ffff
+.text	0x75d6	2	hex	c046
+.text	0x75e0	4	hex	5cb4ffff
+.text	0x75e6	2	hex	c046
+.text	0x75f0	4	hex	58b4ffff
+.text	0x75f6	2	hex	c046
+.text	0x7600	4	hex	54b4ffff
+.text	0x7606	2	hex	c046
+.text	0x7610	4	hex	50b4ffff
+.text	0x7616	2	hex	c046
+.text	0x7620	4	hex	4cb4ffff
+.text	0x7626	2	hex	c046
+.text	0x7630	4	hex	48b4ffff
+.text	0x7636	2	hex	c046
+.text	0x7640	4	hex	44b4ffff
+.text	0x7646	2	hex	c046
+.text	0x7650	4	hex	40b4ffff
+.text	0x7656	2	hex	c046
+.text	0x7660	4	hex	3cb4ffff
+.text	0x7666	2	hex	c046
+.text	0x7670	4	hex	38b4ffff
+.text	0x7676	2	hex	c046
+.text	0x7680	4	hex	40b4ffff
+.text	0x7686	2	hex	c046
+.text	0x7690	4	hex	04f9ffff
+.text	0x7696	2	hex	c046
+.text	0x76a0	4	hex	e4f8ffff
+.text	0x76a6	2	hex	c046
+.text	0x76b0	4	hex	f4f8ffff
+.text	0x76b6	2	hex	c046
+.text	0x76c0	4	hex	f4f8ffff
+.text	0x76c6	2	hex	c046
+.text	0x76d0	4	hex	6cf9ffff
+.text	0x76d6	2	hex	c046
+.text	0x76e0	4	hex	ecb3ffff
+.text	0x76e6	2	hex	c046
+.text	0x76f0	4	hex	80f8ffff
+.text	0x76f6	2	hex	c046
+.text	0x7700	4	hex	d8b3ffff
+.text	0x7706	2	hex	c046
+.text	0x7710	4	hex	d4b3ffff
+.text	0x7716	2	hex	c046
+.text	0x7720	4	hex	d8f8ffff
+.text	0x7726	2	hex	c046
+.text	0x7730	4	hex	20f9ffff
+.text	0x7736	2	hex	c046
+.text	0x7740	4	hex	5cf8ffff
+.text	0x7746	2	hex	c046
+.text	0x7750	4	hex	3cf8ffff
+.text	0x7756	2	hex	c046
+.text	0x7760	4	hex	4cf8ffff
+.ARM.extab	0x7764	32	le32	8101b108 8400b0b0 00000000 8101b286 07abb0b0 00000000 8101b103 a801b0b0
+.ARM.extab	0x7784	32	le32	00000000 8101b29e 01abb0b0 00000000 8101b108 8400b0b0 00000000 8101b108
+.ARM.extab	0x77a4	32	le32	8400b0b0 00000000 8101b108 8400b0b0 00000000 8101b108 8400b0b0 00000000
+.ARM.extab	0x77c4	32	le32	8101b103 a801b0b0 00000000 8101b103 a801b0b0 00000000 8101b108 8400b0b0
+.ARM.extab	0x77e4	32	le32	00000000 8101b102 8400b0b0 00000000 8101b108 8400b0b0 00000000 8101b108
+.ARM.extab	0x7804	32	le32	8400b0b0 00000000 8101b108 8400b0b0 00000000 8101b108 8400b0b0 00000000
+.ARM.extab	0x7824	32	le32	8101b108 8400b0b0 00000000 8101b108 8400b0b0 00000000 8101b108 8400b0b0
+.ARM.extab	0x7844	32	le32	00000000 8101b108 8400b0b0 00000000 8101b108 8400b0b0 00000000 8101b108
+.ARM.extab	0x7864	20	le32	8400b0b0 00000000 8101b108 8400b0b0 00000000
+.ARM.exidx	0x7878	32	le32	7fffb2c4 80a9b0b0 7fffb2e2 808400b0 7fffb312 80a9b0b0 7fffb32a 80b108a9
+.ARM.exidx	0x7898	32	le32	7fffb378 80a9b0b0 7fffb394 80b107ab 7fffb478 80a9b0b0 7fffb4a0 80b108ab
+.ARM.exidx	0x78b8	32	le32	7fffb53c 80b107ab 7fffb5ac 80a8b0b0 7fffb5d0 80b107ab 7fffb638 8010abb0
+.ARM.exidx	0x78d8	32	le32	7fffb8ec 808400b0 7fffb914 7ffffe80 7fffb95c 800aabb0 7fffbb84 8008abb0
+.ARM.exidx	0x78f8	32	le32	7fffbd08 800cabb0 7fffbee0 80b108ab 7fffbf58 7ffffe64 7fffc01c 80b107ab
+.ARM.exidx	0x7918	32	le32	7fffc0fe 80a8b0b0 7fffc10c 808400b0 7fffc158 80b107ab 7fffc1a4 80b108a9
+.ARM.exidx	0x7938	32	le32	7fffc242 800aabb0 7fffc2dc 8006abb0 7fffc3a0 80b103aa 7fffc3de 00000001
+.ARM.exidx	0x7958	32	le32	7fffc3d6 7ffffe20 7fffc3ea 80aab0b0 7fffc40e 800aabb0 7fffc476 80b108a9
+.ARM.exidx	0x7978	32	le32	7fffc49a 80a8b0b0 7fffc4a8 8006abb0 7fffc580 808400b0 7fffc594 80b108ab
+.ARM.exidx	0x7998	32	le32	7fffc612 8028abb0 7fffc770 802eabb0 7fffca80 00000001 7fffca78 8004abb0
+.ARM.exidx	0x79b8	32	le32	7fffcad4 7ffffdcc 7fffcbc4 80a8b0b0 7fffcbd8 80b108ab 7fffcc14 801aabb0
+.ARM.exidx	0x79d8	32	le32	7fffcc82 8016abb0 7fffccc6 7ffffdb0 7fffccd4 8004abb0 7fffcd48 80b108ab
+.ARM.exidx	0x79f8	32	le32	7fffcd68 00000001 7fffcd60 8012abb0 7fffd078 80abb0b0 7fffd0e4 800aabb0
+.ARM.exidx	0x7a18	32	le32	7fffd278 8006abb0 7fffd3d8 80b107ab 7fffd462 80a9b0b0 7fffd536 80b108a9
+.ARM.exidx	0x7a38	32	le32	7fffd5f8 8016abb0 7fffd84c 80b108ab 7fffd8b0 7ffffd54 7fffd8b2 7ffffd58
+.ARM.exidx	0x7a58	32	le32	7fffd8b4 808400b0 7fffd932 80b108a9 7fffd97c 800aabb0 7fffda48 80b107ab
+.ARM.exidx	0x7a78	32	le32	7fffdad0 80a8b0b0 7fffdae0 80b107ab 7fffdbe8 800aabb0 7fffde44 80a8b0b0
+.ARM.exidx	0x7a98	32	le32	7fffde58 00000001 7fffde50 7ffffd14 7fffde52 7ffffd18 7fffde64 80a8b0b0
+.ARM.exidx	0x7ab8	32	le32	7fffde68 7ffffd14 7fffde7c 8004abb0 7fffdfb4 7ffffd10 7fffdfd0 80b107a9
+.ARM.exidx	0x7ad8	32	le32	7fffdff0 80b107ab 7fffe028 80b108a9 7fffe0c4 80b108ab 7fffe114 00000001
+.ARM.exidx	0x7af8	32	le32	7fffea8c 7ffffcec 7fffea94 80b107ab 7fffeaec 808400b0 7fffeafc 8006abb0
+.ARM.exidx	0x7b18	32	le32	7fffeb66 808400b0 7fffeb90 80b103aa 7fffec28 80a8b0b0 7fffec6a 808400b0
+.ARM.exidx	0x7b38	32	le32	7fffec72 80b0b0b0 7fffec70 80aab0b0 7fffeca2 80b276ab 7fffed5c 80b0b0b0
+.ARM.exidx	0x7b58	32	le32	7fffed58 80383fab 7fffed9e 7ffffc90 7fffedaa 80aab0b0 7fffede6 7ffffc8c
+.ARM.exidx	0x7b78	32	le32	7fffedf8 80b0b0b0 7fffedf2 7ffffc88 7fffedfa 80a8b0b0 7fffee26 80b10fa8
+.ARM.exidx	0x7b98	32	le32	7fffee34 80a8b0b0 7fffee60 80b10fa8 7fffee70 80b20eab 7fffeed8 800cabb0
+.ARM.exidx	0x7bb8	32	le32	7ffff150 7ffffc5c 7ffff152 7ffffc60 7ffff154 7ffffc64 7ffff156 80063fab
+.ARM.exidx	0x7bd8	32	le32	7ffff39c 00000001 7ffff564 808400b0 7ffff58e 80b10fa8 7ffff59c 7ffffc48
+.ARM.exidx	0x7bf8	32	le32	7ffff59c 8006abb0 7ffff824 80b10fa8 7ffff842 7ffffc3c 7ffff844 7ffffc40
+.ARM.exidx	0x7c18	24	le32	7ffff850 7ffffc44 7ffff84e 7ffffc48 7ffffb3c 00000001
+.rodata	0x7c30	26	hex	0000010001000200040008000100010002000400080004000800
+.rodata	0x7c4a	5	cstring	"Exif"
+.rodata	0x7c4f	2	zero	-
+.rodata	0x7c51	29	cstring	"http://ns.adobe.com/xap/1.0/"
+.rodata	0x7c6e	18	hex	00ffe1000000b400000000005a0000000e01
+.rodata	0x7c80	42	cstring	"http://ns.google.com/photos/1.0/panorama/"
+.rodata	0x7caa	9	cstring	"GT-I8190"
+.rodata	0x7cb3	9	cstring	".nomedia"
+.rodata	0x7cbc	18	cstring	"libjnigraphics.so"
+.rodata	0x7cce	22	cstring	"AndroidBitmap_getInfo"
+.rodata	0x7ce4	25	cstring	"AndroidBitmap_lockPixels"
+.rodata	0x7cfd	27	cstring	"AndroidBitmap_unlockPixels"
+.rodata	0x7d18	4	cstring	"GIF"
+.rodata	0x7d1c	4	cstring	"87a"
+.rodata	0x7d20	4	cstring	"89a"
+.rodata	0x7d24	18	cstring	"java/lang/Integer"
+.rodata	0x7d36	7	cstring	"<init>"
+.rodata	0x7d3d	5	cstring	"(I)V"
+.rodata	0x7d42	17	cstring	"java/lang/Double"
+.rodata	0x7d53	5	cstring	"(D)V"
+.rodata	0x7d58	13	cstring	"java/io/File"
+.rodata	0x7d65	8	cstring	"getPath"
+.rodata	0x7d6d	21	cstring	"()Ljava/lang/String;"
+.rodata	0x7d82	32	hex	2f0000000100030007000f001f003f007f00ff00ff01ff03ff07ff0fff1fff3f
+.rodata	0x7da2	4	hex	ff7fffff
+<file-gap>	0x7da6	106	zero	-
+.data	0x8000	8	hex	000000000c000000
+.data	0x8008	13	cstring	"/mnt/sdcard/"
+.data	0x8015	1011	zero	-
+.comment	0x8408	1	zero	-
+.comment	0x8409	37	cstring	"GCC: (GNU) 4.6 20120106 (prerelease)"
+.comment	0x842e	15	cstring	"GCC: (GNU) 4.8"
+<file-gap>	0x843d	3	zero	-
+.note.gnu.gold-version	0x8440	12	hex	040000000900000004000000
+.note.gnu.gold-version	0x844c	4	cstring	"GNU"
+.note.gnu.gold-version	0x8450	10	cstring	"gold 1.11"
+.note.gnu.gold-version	0x845a	2	zero	-
+.ARM.attributes	0x845c	32	hex	412c000000616561626900012200000005355445000604080109010a02120414
+.ARM.attributes	0x847c	13	hex	011501170318011a021e022c01
+<file-gap>	0x8549	3	zero	-

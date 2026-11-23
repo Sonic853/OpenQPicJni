@@ -1,0 +1,1 @@
+; Independent Ghidra disassembly; lseek

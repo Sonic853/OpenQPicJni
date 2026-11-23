@@ -1,0 +1,64 @@
+# GIF JNI：实现依据与自测
+
+`src/gif.cpp` 实现 12 个 `gif*` JNI 入口和 `qpic::initGif()`；`src/gif_codec.hpp` 是它使用的容器、LZW 和合成代码。调用顺序为打开 fd、分配索引缓冲、按帧 decode/draw、分别释放缓冲和图像。画布由 Java 持有，两个解码缓冲可以交替使用。
+
+## 原库依据
+
+下表是 `analysis/native/ghidra-{arm,x86}-final/` 内 `.c` / `.asm` 的 **Ghidra 地址**（导入基址 `0x10000`）。DEX 名称/描述符另见 `analysis/native/INTERFACES.md`；JNI 映射证据为 `ev_527bb22690ff4a50281c13db07d7bd64018e4435b69b8ca4a5b65e5bce9d8859`。算法判断来自两份静态导出。
+
+| 行为 | ARM | x86 |
+|---|---|---|
+| 从 fd 的字节 0 读 GIF87a/89a；逻辑宽高、全局表、背景索引；关闭后的资源归属 | `15670`, `158d4` | `173f0`, `17810` |
+| 全局/局部表颜色打包；GCE、扩展子块和逐帧索引 | `14df8`, `14e8a`, `14ed4`, `14f66`, `15030` | `16870`, `173f0` |
+| 最小码长 1–11，LSB-first 跨子块，Clear、End、前缀/后缀、KwKwK、12 位上限 | `14a80`, `14af4` | `16520`, `165f0` |
+| 索引输出上限、短输出透明补值、JNI 返回延时 | `14c90`, `15392` | `179c0` |
+| 画布清除条件、透明、交错与采样；Bitmap 字节行距、`int[]` 固定行距 | `14760`, `153e4`, `154b8` | `17b10`, `18050` |
+| 动态解析三个 `AndroidBitmap_*` 函数 | `1528c` | `172d0` |
+
+`reference/java/com/alensw/b/h/d.java:38–39,64–90,102–115,127–138` 给出两条画布路径、画布宽高减半和两个独立索引句柄的调用方式。
+
+- 未指定或 0/1 厘秒延时按 100 ms；其他延时乘 10。总时长只累加帧延时。`gifDecodeFrame` 返回延时；短输出有透明索引则用其补齐，否则保留缓冲中原有字节。
+- `gifOpenFD(fd,false)` 将 RGB 表项打为 `0xffRRGGBB`；`true` 打为 `0xffBBGGRR`（小端内存即 RGBA）。`gifSetBkColor` 的 32 位值直接送入画布。
+- 首帧清整张画布。其余帧回看最近一个 disposal 不为 3 的前帧；若没有或其 disposal 为 2，清**紧邻上一帧**的裁切矩形。当前帧透明处保留画布原值。没有“还原上一张快照”的额外画布。
+- 四遍交错发生在绘制阶段。以逻辑屏原点对齐，从每个完整 `sample × sample` 格取右下角像素；奇数尺寸末端的不完整格舍去。Bitmap 用逻辑宽 / Bitmap 宽求倍率，使用实际字节 stride。
+
+## 有意保留的边界与差异
+
+- 普通 fd 用 `fstat`、从 0 开始的 `pread` 快照，不改变共享 fd 位置，也不取得调用者 fd 的所有权。非普通、未报告长度的可 seek 描述符用 `lseek` 取长度并恢复。打开后可立即关闭 fd；后续文件修改不反映到快照中，这与原 `MAP_PRIVATE` 映射的可见性可能不同。
+- 句柄是公共 `Handles<T>` 的 `jint` ID。索引缓冲初始为零，释放、失效或跨类型的句柄不能访问旧内存。超过 256 MiB 的文件、超过 64 Mi 像素的画布/索引缓冲或超过 262144 帧的输入被拒绝。
+- 校验各段/子块边界，仅索引完整帧；后续不能识别或解析的块停止索引，已索引帧仍可用。解码不会跨到下一帧取字节。无有效色表则不绘制，越表颜色不写；容量不足、非正/非二次幂采样、Bitmap 格式或行距不匹配均返回失败。
+- `initGif()` 在三个符号齐备时返回 1，否则 0。原 ARM 与 x86 的成功路径返回最后一个 `dlsym` 的地址，加载失败时两 ABI 的返回值也不同；`JniUtils` 静态初始化没有消费这个数值。
+
+## 验证
+
+在 `native-recovered/` 下，C++ 用例可以独立编译、运行：
+
+```sh
+c++ -std=c++17 -O2 tests/gif_codec_test.cpp -o /tmp/gif_codec_test
+/tmp/gif_codec_test
+```
+
+用例断言码宽增长至 12 位再 Clear、KwKwK、跨子块、两个通道顺序、六帧连续 disposal 状态、局部色表、透明、交错、采样 1/2/4、矩形裁切、画布 padding 及短输出。已用 Windows x64 MSVC `/std:c++17 /W4 /WX /O2` 跑通。此外，JDK ImageIO 把独立的 195×103 索引图编码为 GIF 后，C++ 重建在采样 1/2/4/8 得到的 **26520 个输出像素均与编码前 RGB 一致**。该对照可独立复跑：
+
+```sh
+t=$(mktemp -d)
+javac --release 11 -d "$t" tests/gif_jvm.java
+java -cp "$t" com.alensw.jni.JniUtils --fixture "$t/image.gif" "$t/source.rgb"
+/tmp/gif_codec_test "$t/image.gif" "$t/source.rgb"
+```
+
+生产文件 `gif.cpp` 已用 Android NDK r16b、API 23、`-std=c++1z -Wall -Wextra -Werror` 分别编译为 ARMv5TE Thumb 和 i686 对象；两者用 `nm` 都能看到 12 个 JNI 函数与 `qpic::initGif()`。
+
+Linux/JDK 11+ 的 `int[]` 自测也可仅链接本模块及公共 JNI 胶水；设置 `JAVA_HOME` 后运行：
+
+```sh
+t=$(mktemp -d)
+c++ -std=c++17 -O2 -shared -fPIC -pthread \
+  -I"$JAVA_HOME/include" -I"$JAVA_HOME/include/linux" \
+  src/gif.cpp src/jni.cpp -ldl -o "$t/libgif-test.so"
+javac --release 11 -d "$t" tests/gif_jvm.java
+java -Xcheck:jni --add-opens java.base/java.io=ALL-UNNAMED \
+  -cp "$t" com.alensw.jni.JniUtils "$t/libgif-test.so"
+```
+
+该 JNI 用例先验证 fd 偏移、关闭 fd 后仍可解码、两种通道、透明/背景与缓冲复用，再核对 ImageIO 图像的 `int[]`。本次 Windows 本机已编译该 Java 用例并执行其 `--fixture` 路径；Linux/JVM 的 JNI 调用未在本机执行。原 SO / Android Bitmap 的运行差分由全局 `tests/compare_android.py` 与 `NativeProbe.java` 承担。

@@ -1,0 +1,165 @@
+index	symbol	address	byte_size	elf_type	category	interpretation	coverage	independent_pseudocode	sha256
+1	__aeabi_unwind_cpp_pr0	0x6d09	10	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00016d08.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+2	_ZN13ExifDirectory7AddLastEv	0x2bbb	86	2	EXIF内部C++	JPEG/TIFF/IFD读取、目录存储或APP1重建；见REPORT EXIF章节	关键路径已检查	ghidra-arm-final/00012bba.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+3	_ZNK13ExifDirectory13CalcValueSizeEv	0x2c11	34	2	EXIF内部C++	JPEG/TIFF/IFD读取、目录存储或APP1重建；见REPORT EXIF章节	关键路径已检查	ghidra-arm-final/00012c10.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+4	_ZN10ExifParser19CheckS3MiniPhotoEOIEi	0x2c35	128	2	EXIF内部C++	JPEG/TIFF/IFD读取、目录存储或APP1重建；见REPORT EXIF章节	关键路径已检查	ghidra-arm-final/00012c34.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+5	_ZN10ExifParser5CloseEv	0x2cb5	108	2	EXIF内部C++	JPEG/TIFF/IFD读取、目录存储或APP1重建；见REPORT EXIF章节	关键路径已检查	ghidra-arm-final/00012cb4.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+6	_ZNK10ExifParser7FindTagEii	0x2d21	48	2	EXIF内部C++	JPEG/TIFF/IFD读取、目录存储或APP1重建；见REPORT EXIF章节	关键路径已检查	ghidra-arm-final/00012d20.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+7	_ZN10ExifParser12FillIntEntryEttjPh	0x2d99	92	2	EXIF内部C++	JPEG/TIFF/IFD读取、目录存储或APP1重建；见REPORT EXIF章节	关键路径已检查	ghidra-arm-final/00012d98.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+8	__gnu_thumb1_case_uqi	0x5c05	18	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00015c04.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+9	_ZN10ExifParser10RebuildTagER7ExifTagPhRS2_Rj	0x2df5	120	2	EXIF内部C++	JPEG/TIFF/IFD读取、目录存储或APP1重建；见REPORT EXIF章节	关键路径已检查	ghidra-arm-final/00012df4.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+10	_ZNK10ExifParser6Get32UEPKh	0x2e6d	44	2	EXIF内部C++	JPEG/TIFF/IFD读取、目录存储或APP1重建；见REPORT EXIF章节	关键路径已检查	ghidra-arm-final/00012e6c.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+11	_ZN10ExifParser11RebuildExifEv	0x2f09	700	2	EXIF内部C++	JPEG/TIFF/IFD读取、目录存储或APP1重建；见REPORT EXIF章节	关键路径已检查	ghidra-arm-final/00012f08.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+12	_ZNK10ExifParser6Get32SEPKh	0x31c5	48	2	EXIF内部C++	JPEG/TIFF/IFD读取、目录存储或APP1重建；见REPORT EXIF章节	关键路径已检查	ghidra-arm-final/000131c4.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+13	_ZNK10ExifParser11GetIntValueERK7ExifTag	0x31f5	80	2	EXIF内部C++	JPEG/TIFF/IFD读取、目录存储或APP1重建；见REPORT EXIF章节	关键路径已检查	ghidra-arm-final/000131f4.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+14	__aeabi_unwind_cpp_pr1	0x6d13	10	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00016d12.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+15	_ZN10ExifParser8ParseIFDEPKhS1_S1_ii	0x3245	560	2	EXIF内部C++	JPEG/TIFF/IFD读取、目录存储或APP1重建；见REPORT EXIF章节	关键路径已检查	ghidra-arm-final/00013244.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+16	_ZN10ExifParser14ParseExifOrXmpEiij	0x3475	396	2	EXIF内部C++	JPEG/TIFF/IFD读取、目录存储或APP1重建；见REPORT EXIF章节	关键路径已检查	ghidra-arm-final/00013474.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+17	_ZN10ExifParser6OpenFDEib	0x3601	476	2	EXIF内部C++	JPEG/TIFF/IFD读取、目录存储或APP1重建；见REPORT EXIF章节	关键路径已检查	ghidra-arm-final/00013600.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+18	__aeabi_i2d	0x6038	40	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00016038.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+19	__aeabi_ddiv	0x6380	516	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00016380.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+20	__aeabi_f2d	0x6060	64	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00016060.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+21	_ZNK10ExifParser12GetRealValueEtPKhS1_	0x37e1	128	2	EXIF内部C++	JPEG/TIFF/IFD读取、目录存储或APP1重建；见REPORT EXIF章节	关键路径已检查	ghidra-arm-final/000137e0.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+22	_ZN10ExifParser8GrowFileEiji	0x3861	204	2	EXIF内部C++	JPEG/TIFF/IFD读取、目录存储或APP1重建；见REPORT EXIF章节	关键路径已检查	ghidra-arm-final/00013860.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+23	_ZN10ExifParser8SaveExifEijPKhji	0x392d	136	2	EXIF内部C++	JPEG/TIFF/IFD读取、目录存储或APP1重建；见REPORT EXIF章节	关键路径已检查	ghidra-arm-final/0001392c.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+24	Java_com_alensw_jni_JniUtils_exifOpenFD	0x39b5	98	2	EXIF	JPEG SOF读取成功时返回ExifParser*转jint；否则0	已检查JNI静态行为	ghidra-arm-final/000139b4.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+25	Java_com_alensw_jni_JniUtils_exifClose	0x3a17	20	2	EXIF	释放目录/APP1缓存、close副本fd、delete	已检查JNI静态行为	ghidra-arm-final/00013a16.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+26	Java_com_alensw_jni_JniUtils_exifGetInfo	0x3a2d	84	2	EXIF	1宽/2高/3分量数/4角度/10全景标记/11采样兼容标记	已检查JNI静态行为	ghidra-arm-final/00013a2c.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+27	Java_com_alensw_jni_JniUtils_exifGetThumbnail	0x3a81	84	2	EXIF	从APP1缓存按JPEG缩略图偏移和长度复制byte[]	已检查JNI静态行为	ghidra-arm-final/00013a80.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+28	Java_com_alensw_jni_JniUtils_exifGetValue	0x3ad5	166	2	EXIF	Integer/Double/ASCII byte[]；GPS或IFD0→EXIF→IFD1查找	已检查JNI静态行为	ghidra-arm-final/00013ad4.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+29	_Z16NewIntegerObjectP7_JNIEnvi	0x5a7d	36	2	JNI值构造	byte[]复制或Integer/Double装箱	已检查	ghidra-arm-final/00015a7c.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+30	_Z15NewDoubleObjectP7_JNIEnvd	0x5aa1	40	2	JNI值构造	byte[]复制或Integer/Double装箱	已检查	ghidra-arm-final/00015aa0.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+31	_Z12NewByteArrayP7_JNIEnvPKvi	0x5ac9	64	2	JNI值构造	byte[]复制或Integer/Double装箱	已检查	ghidra-arm-final/00015ac8.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+32	Java_com_alensw_jni_JniUtils_exifGet3RealValue	0x3b7b	160	2	EXIF	按+0,+8,+16读取三个实数到double[3]	已检查JNI静态行为	ghidra-arm-final/00013b7a.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+33	__aeabi_idivmod	0x5d49	18	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00015d48.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+34	Java_com_alensw_jni_JniUtils_exifSetDegrees	0x3c1d	204	2	EXIF	90→6/180→3/270→8/其他→1；改Orientation或重建APP1写回	已检查JNI静态行为	ghidra-arm-final/00013c1c.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+35	Java_com_alensw_jni_JniUtils_exifSaveTo	0x3ce9	70	2	EXIF	源方向置1、移除源缩略图引用、重建后写入目标fd	已检查JNI静态行为	ghidra-arm-final/00013ce8.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+36	_ZN7_JNIEnv14CallVoidMethodEP8_jobjectP10_jmethodIDz	0x3d2f	28	2	JNI C++薄封装	按JNI函数表槽位转发；含varargs/V调用封装	槽位/调用点核对	ghidra-arm-final/00013d2e.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+37	_ZN11FileTypeMap9RemoveAllEv	0x3d4b	44	2	扫描内部C++	扩展名链表释放或(CIJLjava/lang/String;)V回调	已检查	ghidra-arm-final/00013d4a.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+38	_ZN11FileScanner11AddToFolderEP7_JNIEnvP8_jobjectPKccRK4stat	0x3d77	112	2	扫描内部C++	扩展名链表释放或(CIJLjava/lang/String;)V回调	已检查	ghidra-arm-final/00013d76.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+39	Java_com_alensw_jni_JniUtils_fsCreateScanner	0x3de7	44	2	扫描	FromReflectedMethod缓存jmethodID；返回0x408字节扫描器指针	已检查JNI静态行为	ghidra-arm-final/00013de6.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+40	Java_com_alensw_jni_JniUtils_fsDestroyScanner	0x3e13	22	2	扫描	释放256桶链表及扫描器	已检查JNI静态行为	ghidra-arm-final/00013e12.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+41	Java_com_alensw_jni_JniUtils_fsInitExtensions	0x3e29	224	2	扫描	清空旧表；I/V类型+最多4字节OR0x20键；重复项首项胜	已检查JNI静态行为	ghidra-arm-final/00013e28.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+42	Java_com_alensw_jni_JniUtils_fsCancelScan	0x3f09	10	2	扫描	只写扫描器首字节	已检查JNI静态行为	ghidra-arm-final/00013f08.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+43	_ZN7StringTIcE9SetLengthEi	0x3f13	18	2	容器模板	StringT/ArrayT的增长、追加、清空辅助	按调用和伪代码分类	ghidra-arm-final/00013f12.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+44	_ZN7StringTIcE3AddEPKci	0x3f25	134	2	容器模板	StringT/ArrayT的增长、追加、清空辅助	按调用和伪代码分类	ghidra-arm-final/00013f24.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+45	Java_com_alensw_jni_JniUtils_fsScanFolders	0x3fab	358	2	扫描	同步枚举直接子目录并回调D；返回目录回调数	已检查JNI静态行为	ghidra-arm-final/00013faa.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+46	_Z13GetFolderPathP7_JNIEnvP8_jobjectR7StringTIcE	0x5bad	88	2	路径辅助	从File.getPath获得UTF-8字节并追加末尾斜杠	已检查	ghidra-arm-final/00015bac.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+47	Java_com_alensw_jni_JniUtils_fsScanPictures	0x4111	792	2	扫描	同步枚举媒体；flags&1同时回调子目录D；返回媒体数	已检查JNI静态行为	ghidra-arm-final/00014110.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+48	g_cchSDPath	0x9004	4	1	全局数据	JNI缓存、存储路径或AndroidBitmap函数指针；见REPORT结构表	数据引用已定位		e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+49	g_szSDPath	0x9008	1021	1	全局数据	JNI缓存、存储路径或AndroidBitmap函数指针；见REPORT结构表	数据引用已定位		e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+50	_ZN7_JNIEnv17GetStringUTFCharsEP8_jstringPh	0x4585	14	2	JNI C++薄封装	按JNI函数表槽位转发；含varargs/V调用封装	槽位/调用点核对	ghidra-arm-final/00014584.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+51	_ZN7_JNIEnv21ReleaseStringUTFCharsEP8_jstringPKc	0x4593	14	2	JNI C++薄封装	按JNI函数表槽位转发；含varargs/V调用封装	槽位/调用点核对	ghidra-arm-final/00014592.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+52	Java_com_alensw_jni_JniUtils_fuSocketPair	0x45a1	68	2	额外JNI导出	socketpair(AF_UNIX,SOCK_STREAM,0)写入数组；返回bool	已检查JNI静态行为	ghidra-arm-final/000145a0.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+53	Java_com_alensw_jni_JniUtils_fuGetFileSize	0x45e5	64	2	文件	stat得到64位st_size	已检查JNI静态行为	ghidra-arm-final/000145e4.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+54	Java_com_alensw_jni_JniUtils_fuGetFileTime	0x4625	54	2	文件	stat得到32位st_mtime秒	已检查JNI静态行为	ghidra-arm-final/00014624.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+55	__aeabi_lmul	0x6595	94	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00016594.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+56	Java_com_alensw_jni_JniUtils_fuGetAvailBytes	0x465b	76	2	文件	statfs的block_size * 64位available_blocks	已检查JNI静态行为	ghidra-arm-final/0001465a.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+57	Java_com_alensw_jni_JniUtils_fuCopyFD	0x46a7	22	2	文件	从当前位置按8192字节read/write；累计正字节数才true	已检查JNI静态行为	ghidra-arm-final/000146a6.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+58	Java_com_alensw_jni_JniUtils_fuCopyFile	0x46bd	124	2	额外JNI导出	open源O_RDONLY、目标O_WRONLY|O_CREAT；调用同一复制内核后close	已检查JNI静态行为	ghidra-arm-final/000146bc.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+59	Java_com_alensw_jni_JniUtils_fuHasNoMedia	0x4739	40	2	文件	access检查当前目录及祖先目录的.nomedia	已检查JNI静态行为	ghidra-arm-final/00014738.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+60	_Z18ff_lzw_decode_initP8LZWStatePKhii	0x4a81	116	2	LZW内核	GIF模式字典解码；另有mode==1增宽参数，未恢复TIFF模式	双ABI核对并有限重写	ghidra-arm-final/00014a80.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+61	_Z13ff_lzw_decodeP8LZWStatePhi	0x4af5	412	2	LZW内核	GIF模式字典解码；另有mode==1增宽参数，未恢复TIFF模式	双ABI核对并有限重写	ghidra-arm-final/00014af4.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+62	_ZN8GifImage11DecodeFrameEiPh	0x4c91	360	2	GIF内部C++	GIF帧索引、子块、调色板、解码或释放；见REPORT GIF章节	关键路径已检查	ghidra-arm-final/00014c90.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+63	_ZN8GifImage15BuildColorTableEPKhi	0x4df9	146	2	GIF内部C++	GIF帧索引、子块、调色板、解码或释放；见REPORT GIF章节	关键路径已检查	ghidra-arm-final/00014df8.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+64	_ZNK8GifImage15GetSubBlocksLenEj	0x4e8b	74	2	GIF内部C++	GIF帧索引、子块、调色板、解码或释放；见REPORT GIF章节	关键路径已检查	ghidra-arm-final/00014e8a.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+65	_ZNK8GifImage12GetNextBlockEv	0x4ed5	146	2	GIF内部C++	GIF帧索引、子块、调色板、解码或释放；见REPORT GIF章节	关键路径已检查	ghidra-arm-final/00014ed4.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+66	_ZNK8GifImage15GetNextBlockLenEv	0x4f67	202	2	GIF内部C++	GIF帧索引、子块、调色板、解码或释放；见REPORT GIF章节	关键路径已检查	ghidra-arm-final/00014f66.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+67	_ZN8GifImage13FindNextFrameEv	0x5031	604	2	GIF内部C++	GIF帧索引、子块、调色板、解码或释放；见REPORT GIF章节	关键路径已检查	ghidra-arm-final/00015030.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+68	_Z7gifInitv	0x528d	108	2	AndroidBitmap桥接	dlopen libjnigraphics.so并dlsym三个AndroidBitmap接口	已检查	ghidra-arm-final/0001528c.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+69	s_getInfo	0x9410	4	1	全局数据	JNI缓存、存储路径或AndroidBitmap函数指针；见REPORT结构表	数据引用已定位		e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+70	s_lockPixels	0x940c	4	1	全局数据	JNI缓存、存储路径或AndroidBitmap函数指针；见REPORT结构表	数据引用已定位		e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+71	s_unlockPixels	0x9408	4	1	全局数据	JNI缓存、存储路径或AndroidBitmap函数指针；见REPORT结构表	数据引用已定位		e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+72	Java_com_alensw_jni_JniUtils_gifAllocBuffer	0x52f9	10	2	GIF	malloc(size)返回指针转jint	已检查JNI静态行为	ghidra-arm-final/000152f8.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+73	Java_com_alensw_jni_JniUtils_gifFreeBuffer	0x5303	10	2	GIF	free(pointer)	已检查JNI静态行为	ghidra-arm-final/00015302.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+74	Java_com_alensw_jni_JniUtils_gifGetDuration	0x530d	32	2	GIF	读取累计毫秒时长	已检查JNI静态行为	ghidra-arm-final/0001530c.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+75	Java_com_alensw_jni_JniUtils_gifGetFrameCount	0x532d	16	2	GIF	读取已索引帧数	已检查JNI静态行为	ghidra-arm-final/0001532c.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+76	Java_com_alensw_jni_JniUtils_gifGetImageWidth	0x533d	32	2	GIF	逻辑屏宽	已检查JNI静态行为	ghidra-arm-final/0001533c.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+77	Java_com_alensw_jni_JniUtils_gifGetImageHeight	0x535d	32	2	GIF	逻辑屏高	已检查JNI静态行为	ghidra-arm-final/0001535c.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+78	Java_com_alensw_jni_JniUtils_gifSetBkColor	0x537d	22	2	GIF	直接覆盖背景颜色字段	已检查JNI静态行为	ghidra-arm-final/0001537c.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+79	Java_com_alensw_jni_JniUtils_gifDecodeFrame	0x5393	80	2	GIF	LZW解码索引；短输出可补透明索引；返回帧延时ms	已检查JNI静态行为	ghidra-arm-final/00015392.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+80	__aeabi_uidiv	0x5c19	0	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00015c18.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+81	Java_com_alensw_jni_JniUtils_gifDrawFrame	0x53e5	212	2	GIF	AndroidBitmap_getInfo/lockPixels→合成→unlock；要求RGBA_8888	已检查JNI静态行为	ghidra-arm-final/000153e4.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+82	__aeabi_idiv	0x5cad	0	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00015cac.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+83	Java_com_alensw_jni_JniUtils_gifDrawFrame2	0x54b9	144	2	GIF	GetPrimitiveArrayCritical→同一合成逻辑→Release(mode0)	已检查JNI静态行为	ghidra-arm-final/000154b8.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+84	_ZN6ArrayTIN8GifImage5FrameEE9RemoveAllEv	0x5549	24	2	容器模板	StringT/ArrayT的增长、追加、清空辅助	按调用和伪代码分类	ghidra-arm-final/00015548.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+85	_ZN8GifImage5CloseEv	0x5561	270	2	GIF内部C++	GIF帧索引、子块、调色板、解码或释放；见REPORT GIF章节	关键路径已检查	ghidra-arm-final/00015560.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+86	Java_com_alensw_jni_JniUtils_gifOpenFD	0x5671	612	2	GIF	mmap只读私有映射；校验GIF87a/89a；建调色板和全部帧索引	已检查JNI静态行为	ghidra-arm-final/00015670.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+87	Java_com_alensw_jni_JniUtils_gifClose	0x58d5	28	2	GIF	munmap、释放LZW状态/全局及局部色表/帧数组、delete	已检查JNI静态行为	ghidra-arm-final/000158d4.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+88	_ZN7_JNIEnv9FindClassEPKc	0x58f1	10	2	JNI C++薄封装	按JNI函数表槽位转发；含varargs/V调用封装	槽位/调用点核对	ghidra-arm-final/000158f0.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+89	_ZN7_JNIEnv9NewObjectEP7_jclassP10_jmethodIDz	0x58fb	26	2	JNI C++薄封装	按JNI函数表槽位转发；含varargs/V调用封装	槽位/调用点核对	ghidra-arm-final/000158fa.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+90	_ZN7_JNIEnv11GetMethodIDEP7_jclassPKcS3_	0x5915	12	2	JNI C++薄封装	按JNI函数表槽位转发；含varargs/V调用封装	槽位/调用点核对	ghidra-arm-final/00015914.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+91	_ZN7_JNIEnv16CallObjectMethodEP8_jobjectP10_jmethodIDz	0x5921	28	2	JNI C++薄封装	按JNI函数表槽位转发；含varargs/V调用封装	槽位/调用点核对	ghidra-arm-final/00015920.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+92	Java_com_alensw_jni_JniUtils_init	0x593d	320	2	初始化	缓存Integer/Double构造器、File.getPath；尾调gifInit	已检查JNI静态行为	ghidra-arm-final/0001593c.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+93	g_cInteger	0x9424	4	1	全局数据	JNI缓存、存储路径或AndroidBitmap函数指针；见REPORT结构表	数据引用已定位		e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+94	g_mIntegerInit	0x9420	4	1	全局数据	JNI缓存、存储路径或AndroidBitmap函数指针；见REPORT结构表	数据引用已定位		e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+95	g_cDouble	0x941c	4	1	全局数据	JNI缓存、存储路径或AndroidBitmap函数指针；见REPORT结构表	数据引用已定位		e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+96	g_mDoubleInit	0x9418	4	1	全局数据	JNI缓存、存储路径或AndroidBitmap函数指针；见REPORT结构表	数据引用已定位		e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+97	g_mFileGetPath	0x9414	4	1	全局数据	JNI缓存、存储路径或AndroidBitmap函数指针；见REPORT结构表	数据引用已定位		e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+98	_ZN6ArrayTIcE10GrowBufferEi	0x5b09	74	2	容器模板	StringT/ArrayT的增长、追加、清空辅助	按调用和伪代码分类	ghidra-arm-final/00015b08.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+99	_Z14AddSlashToPathPKcR7StringTIcE	0x5b55	88	2	路径辅助	从File.getPath获得UTF-8字节并追加末尾斜杠	已检查	ghidra-arm-final/00015b54.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+100	__udivsi3	0x5c19	128	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00015c18.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+101	__aeabi_idiv0	0x6584	16	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00016584.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+102	__aeabi_uidivmod	0x5c99	18	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00015c98.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+103	__divsi3	0x5cad	156	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00015cac.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+104	__aeabi_drsub	0x5d5c	0	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00015d5c.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+105	__subdf3	0x5d64	688	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00015d64.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+106	__aeabi_dsub	0x5d64	688	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00015d64.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+107	__adddf3	0x5d68	684	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00015d68.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+108	__aeabi_dadd	0x5d68	684	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00015d68.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+109	__floatunsidf	0x6014	36	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00016014.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+110	__aeabi_ui2d	0x6014	36	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00016014.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+111	__floatsidf	0x6038	40	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00016038.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+112	__extendsfdf2	0x6060	64	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00016060.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+113	__floatundidf	0x60a0	116	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/000160a0.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+114	__aeabi_ul2d	0x60a0	116	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/000160a0.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+115	__floatdidf	0x60b4	96	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/000160b4.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+116	__aeabi_l2d	0x60b4	96	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/000160b4.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+117	__muldf3	0x6114	620	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00016114.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+118	__aeabi_dmul	0x6114	620	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00016114.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+119	__divdf3	0x6380	516	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00016380.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+120	__aeabi_ldiv0	0x6584	16	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00016584.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+121	__muldi3	0x6595	94	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00016594.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+122	__aeabi_unwind_cpp_pr2	0x6d1d	10	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00016d1c.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+123	__gnu_Unwind_Restore_VFP_D	0x6f98	0	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00016f98.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+124	__gnu_Unwind_Restore_VFP	0x6f88	0	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00016f88.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+125	__gnu_Unwind_Restore_VFP_D_16_to_31	0x6fa8	0	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00016fa8.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+126	__gnu_Unwind_Restore_WMMXD	0x6fb8	0	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00016fb8.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+127	__gnu_Unwind_Restore_WMMXC	0x7040	0	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00017040.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+128	restore_core_regs	0x6f74	20	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00016f74.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+129	_Unwind_GetCFA	0x68ad	4	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/000168ac.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+130	__gnu_Unwind_RaiseException	0x68b1	78	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/000168b0.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+131	__gnu_Unwind_ForcedUnwind	0x68ff	20	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/000168fe.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+132	__gnu_Unwind_Resume	0x6913	68	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00016912.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+133	__gnu_Unwind_Resume_or_Rethrow	0x6957	26	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00016956.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+134	_Unwind_Complete	0x6971	2	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00016970.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+135	_Unwind_DeleteException	0x6973	16	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00016972.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+136	_Unwind_VRS_Get	0x6983	52	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00016982.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+137	_Unwind_VRS_Set	0x69cd	52	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/000169cc.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+138	__gnu_Unwind_Backtrace	0x6a19	112	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00016a18.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+139	__gnu_unwind_execute	0x7195	656	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00017194.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+140	_Unwind_VRS_Pop	0x6d27	590	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00016d26.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+141	__gnu_Unwind_Save_WMMXD	0x6ffc	0	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00016ffc.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+142	__gnu_Unwind_Save_WMMXC	0x7054	0	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00017054.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+143	__gnu_Unwind_Save_VFP_D	0x6fa0	0	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00016fa0.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+144	__gnu_Unwind_Save_VFP	0x6f90	0	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00016f90.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+145	__gnu_Unwind_Save_VFP_D_16_to_31	0x6fb0	0	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00016fb0.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+146	__restore_core_regs	0x6f74	20	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00016f74.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+147	___Unwind_RaiseException	0x7068	42	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00017068.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+148	_Unwind_RaiseException	0x7068	42	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00017068.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+149	___Unwind_Resume	0x7094	42	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00017094.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+150	_Unwind_Resume	0x7094	42	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00017094.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+151	___Unwind_Resume_or_Rethrow	0x70c0	42	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/000170c0.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+152	_Unwind_Resume_or_Rethrow	0x70c0	42	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/000170c0.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+153	___Unwind_ForcedUnwind	0x70ec	42	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/000170ec.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+154	_Unwind_ForcedUnwind	0x70ec	42	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/000170ec.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+155	___Unwind_Backtrace	0x7118	42	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00017118.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+156	_Unwind_Backtrace	0x7118	42	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00017118.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+157	__gnu_unwind_frame	0x7425	38	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00017424.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+158	_Unwind_GetRegionStart	0x744b	10	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/0001744a.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+159	_Unwind_GetLanguageSpecificData	0x7455	20	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00017454.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+160	_Unwind_GetDataRelBase	0x7469	6	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/00017468.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+161	_Unwind_GetTextRelBase	0x746f	6	2	ARM编译器/异常展开运行库	整除、软浮点、AEABI或_Unwind运行库；不是应用JNI	符号分类，未逐条审计运行库	ghidra-arm-final/0001746e.c	e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+162	_edata	0x9408	0	0	ELF链接边界	段/映像边界符号，不是可调用函数	元数据		e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+163	__bss_start	0x9408	0	0	ELF链接边界	段/映像边界符号，不是可调用函数	元数据		e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340
+164	_end	0x9428	0	0	ELF链接边界	段/映像边界符号，不是可调用函数	元数据		e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340

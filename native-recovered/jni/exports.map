@@ -1,0 +1,4 @@
+{
+    global: Java_com_alensw_jni_JniUtils_*; JNI_OnUnload;
+    local: *;
+};

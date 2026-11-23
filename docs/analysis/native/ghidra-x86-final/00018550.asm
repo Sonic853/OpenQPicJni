@@ -1,0 +1,14 @@
+; Independent Ghidra disassembly; CallObjectMethod
+00018550	8d6424e4	LEA ESP,[ESP + -0x1c]
+00018554	8b442420	MOV EAX,dword ptr [ESP + 0x20]
+00018558	8d4c242c	LEA ECX,[ESP + 0x2c]
+0001855c	8b10	MOV EDX,dword ptr [EAX]
+0001855e	894c240c	MOV dword ptr [ESP + 0xc],ECX
+00018562	8b4c2428	MOV ECX,dword ptr [ESP + 0x28]
+00018566	890424	MOV dword ptr [ESP],EAX
+00018569	894c2408	MOV dword ptr [ESP + 0x8],ECX
+0001856d	8b4c2424	MOV ECX,dword ptr [ESP + 0x24]
+00018571	894c2404	MOV dword ptr [ESP + 0x4],ECX
+00018575	ff928c000000	CALL dword ptr [EDX + 0x8c]
+0001857b	8d64241c	LEA ESP,[ESP + 0x1c]
+0001857f	c3	RET

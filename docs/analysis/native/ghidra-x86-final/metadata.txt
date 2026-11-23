@@ -1,0 +1,11 @@
+Independent local Ghidra analysis. Not REA Evidence.
+Ghidra: 12.1.4
+Executable: /D:/Git/OpenPic/analysis/extracted/lib/x86/libqpicjni156.so
+SHA256: 5277d455bff687ce8749709d22002dc84fcdbde951a9290c2e26fbaa268823df
+Language: x86:LE:32:default
+Compiler: gcc
+Image base: 00010000
+Analysis metadata repairs applied: true
+If repaired: x86 0x1176b callfixup=get_pc_thunk_bx; JNI signatures from DEX.
+Helper prototypes corrected from call-site ABI; inferred, not original source types.
+x86 switch overrides: JMP 0x124be table 0x18eb0[34]; JMP 0x1691f table 0x18f38[7]; JMP 0x169d3 table 0x18f54[7]; GOT 0x1af78.

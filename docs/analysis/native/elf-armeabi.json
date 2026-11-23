@@ -1,0 +1,3948 @@
+{
+  "path": "D:\\Git\\OpenPic\\analysis\\extracted\\lib\\armeabi\\libqpicjni156.so",
+  "sha256": "e5fd228d0794f113b0988c1087bbdc297d48090732ae6867daa0095443da7340",
+  "size": 35004,
+  "machine": 40,
+  "entry": "0x0",
+  "sections": [
+    {
+      "name_offset": 0,
+      "type": 0,
+      "flags": 0,
+      "address": 0,
+      "offset": 0,
+      "size": 0,
+      "link": 0,
+      "info": 0,
+      "alignment": 0,
+      "entry_size": 0,
+      "name": ""
+    },
+    {
+      "name_offset": 11,
+      "type": 1,
+      "flags": 2,
+      "address": 308,
+      "offset": 308,
+      "size": 19,
+      "link": 0,
+      "info": 0,
+      "alignment": 1,
+      "entry_size": 0,
+      "name": ".interp"
+    },
+    {
+      "name_offset": 19,
+      "type": 11,
+      "flags": 2,
+      "address": 328,
+      "offset": 328,
+      "size": 3248,
+      "link": 3,
+      "info": 1,
+      "alignment": 4,
+      "entry_size": 16,
+      "name": ".dynsym"
+    },
+    {
+      "name_offset": 27,
+      "type": 3,
+      "flags": 2,
+      "address": 3576,
+      "offset": 3576,
+      "size": 4917,
+      "link": 0,
+      "info": 0,
+      "alignment": 1,
+      "entry_size": 0,
+      "name": ".dynstr"
+    },
+    {
+      "name_offset": 35,
+      "type": 5,
+      "flags": 2,
+      "address": 8496,
+      "offset": 8496,
+      "size": 1608,
+      "link": 2,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 4,
+      "name": ".hash"
+    },
+    {
+      "name_offset": 41,
+      "type": 9,
+      "flags": 2,
+      "address": 10104,
+      "offset": 10104,
+      "size": 152,
+      "link": 2,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 8,
+      "name": ".rel.dyn"
+    },
+    {
+      "name_offset": 50,
+      "type": 9,
+      "flags": 2,
+      "address": 10256,
+      "offset": 10256,
+      "size": 288,
+      "link": 2,
+      "info": 7,
+      "alignment": 4,
+      "entry_size": 8,
+      "name": ".rel.plt"
+    },
+    {
+      "name_offset": 54,
+      "type": 1,
+      "flags": 6,
+      "address": 10544,
+      "offset": 10544,
+      "size": 452,
+      "link": 0,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 0,
+      "name": ".plt"
+    },
+    {
+      "name_offset": 59,
+      "type": 1,
+      "flags": 6,
+      "address": 11000,
+      "offset": 11000,
+      "size": 19564,
+      "link": 0,
+      "info": 0,
+      "alignment": 8,
+      "entry_size": 0,
+      "name": ".text"
+    },
+    {
+      "name_offset": 65,
+      "type": 1,
+      "flags": 2,
+      "address": 30564,
+      "offset": 30564,
+      "size": 276,
+      "link": 0,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 0,
+      "name": ".ARM.extab"
+    },
+    {
+      "name_offset": 76,
+      "type": 1879048193,
+      "flags": 130,
+      "address": 30840,
+      "offset": 30840,
+      "size": 952,
+      "link": 8,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 8,
+      "name": ".ARM.exidx"
+    },
+    {
+      "name_offset": 87,
+      "type": 1,
+      "flags": 2,
+      "address": 31792,
+      "offset": 31792,
+      "size": 374,
+      "link": 0,
+      "info": 0,
+      "alignment": 2,
+      "entry_size": 0,
+      "name": ".rodata"
+    },
+    {
+      "name_offset": 95,
+      "type": 15,
+      "flags": 3,
+      "address": 36368,
+      "offset": 32272,
+      "size": 8,
+      "link": 0,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 0,
+      "name": ".fini_array"
+    },
+    {
+      "name_offset": 107,
+      "type": 14,
+      "flags": 3,
+      "address": 36376,
+      "offset": 32280,
+      "size": 4,
+      "link": 0,
+      "info": 0,
+      "alignment": 1,
+      "entry_size": 0,
+      "name": ".init_array"
+    },
+    {
+      "name_offset": 119,
+      "type": 6,
+      "flags": 3,
+      "address": 36380,
+      "offset": 32284,
+      "size": 256,
+      "link": 3,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 8,
+      "name": ".dynamic"
+    },
+    {
+      "name_offset": 128,
+      "type": 1,
+      "flags": 3,
+      "address": 36636,
+      "offset": 32540,
+      "size": 228,
+      "link": 0,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 0,
+      "name": ".got"
+    },
+    {
+      "name_offset": 133,
+      "type": 1,
+      "flags": 3,
+      "address": 36864,
+      "offset": 32768,
+      "size": 1032,
+      "link": 0,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 0,
+      "name": ".data"
+    },
+    {
+      "name_offset": 139,
+      "type": 8,
+      "flags": 3,
+      "address": 37896,
+      "offset": 33800,
+      "size": 32,
+      "link": 0,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 0,
+      "name": ".bss"
+    },
+    {
+      "name_offset": 144,
+      "type": 1,
+      "flags": 48,
+      "address": 0,
+      "offset": 33800,
+      "size": 53,
+      "link": 0,
+      "info": 0,
+      "alignment": 1,
+      "entry_size": 1,
+      "name": ".comment"
+    },
+    {
+      "name_offset": 153,
+      "type": 7,
+      "flags": 0,
+      "address": 0,
+      "offset": 33856,
+      "size": 28,
+      "link": 0,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 0,
+      "name": ".note.gnu.gold-version"
+    },
+    {
+      "name_offset": 176,
+      "type": 1879048195,
+      "flags": 0,
+      "address": 0,
+      "offset": 33884,
+      "size": 45,
+      "link": 0,
+      "info": 0,
+      "alignment": 1,
+      "entry_size": 0,
+      "name": ".ARM.attributes"
+    },
+    {
+      "name_offset": 1,
+      "type": 3,
+      "flags": 0,
+      "address": 0,
+      "offset": 33929,
+      "size": 192,
+      "link": 0,
+      "info": 0,
+      "alignment": 1,
+      "entry_size": 0,
+      "name": ".shstrtab"
+    }
+  ],
+  "exports": [
+    {
+      "name": "__aeabi_unwind_cpp_pr0",
+      "address": "0x6d09",
+      "size": 10,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZN13ExifDirectory7AddLastEv",
+      "address": "0x2bbb",
+      "size": 86,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZNK13ExifDirectory13CalcValueSizeEv",
+      "address": "0x2c11",
+      "size": 34,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZN10ExifParser19CheckS3MiniPhotoEOIEi",
+      "address": "0x2c35",
+      "size": 128,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZN10ExifParser5CloseEv",
+      "address": "0x2cb5",
+      "size": 108,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZNK10ExifParser7FindTagEii",
+      "address": "0x2d21",
+      "size": 48,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZN10ExifParser12FillIntEntryEttjPh",
+      "address": "0x2d99",
+      "size": 92,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__gnu_thumb1_case_uqi",
+      "address": "0x5c05",
+      "size": 18,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZN10ExifParser10RebuildTagER7ExifTagPhRS2_Rj",
+      "address": "0x2df5",
+      "size": 120,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZNK10ExifParser6Get32UEPKh",
+      "address": "0x2e6d",
+      "size": 44,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZN10ExifParser11RebuildExifEv",
+      "address": "0x2f09",
+      "size": 700,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZNK10ExifParser6Get32SEPKh",
+      "address": "0x31c5",
+      "size": 48,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZNK10ExifParser11GetIntValueERK7ExifTag",
+      "address": "0x31f5",
+      "size": 80,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__aeabi_unwind_cpp_pr1",
+      "address": "0x6d13",
+      "size": 10,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZN10ExifParser8ParseIFDEPKhS1_S1_ii",
+      "address": "0x3245",
+      "size": 560,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZN10ExifParser14ParseExifOrXmpEiij",
+      "address": "0x3475",
+      "size": 396,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZN10ExifParser6OpenFDEib",
+      "address": "0x3601",
+      "size": 476,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__aeabi_i2d",
+      "address": "0x6038",
+      "size": 40,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__aeabi_ddiv",
+      "address": "0x6380",
+      "size": 516,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__aeabi_f2d",
+      "address": "0x6060",
+      "size": 64,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZNK10ExifParser12GetRealValueEtPKhS1_",
+      "address": "0x37e1",
+      "size": 128,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZN10ExifParser8GrowFileEiji",
+      "address": "0x3861",
+      "size": 204,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZN10ExifParser8SaveExifEijPKhji",
+      "address": "0x392d",
+      "size": 136,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_exifOpenFD",
+      "address": "0x39b5",
+      "size": 98,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_exifClose",
+      "address": "0x3a17",
+      "size": 20,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_exifGetInfo",
+      "address": "0x3a2d",
+      "size": 84,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_exifGetThumbnail",
+      "address": "0x3a81",
+      "size": 84,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_exifGetValue",
+      "address": "0x3ad5",
+      "size": 166,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_Z16NewIntegerObjectP7_JNIEnvi",
+      "address": "0x5a7d",
+      "size": 36,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_Z15NewDoubleObjectP7_JNIEnvd",
+      "address": "0x5aa1",
+      "size": 40,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_Z12NewByteArrayP7_JNIEnvPKvi",
+      "address": "0x5ac9",
+      "size": 64,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_exifGet3RealValue",
+      "address": "0x3b7b",
+      "size": 160,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__aeabi_idivmod",
+      "address": "0x5d49",
+      "size": 18,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_exifSetDegrees",
+      "address": "0x3c1d",
+      "size": 204,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_exifSaveTo",
+      "address": "0x3ce9",
+      "size": 70,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZN7_JNIEnv14CallVoidMethodEP8_jobjectP10_jmethodIDz",
+      "address": "0x3d2f",
+      "size": 28,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZN11FileTypeMap9RemoveAllEv",
+      "address": "0x3d4b",
+      "size": 44,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZN11FileScanner11AddToFolderEP7_JNIEnvP8_jobjectPKccRK4stat",
+      "address": "0x3d77",
+      "size": 112,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_fsCreateScanner",
+      "address": "0x3de7",
+      "size": 44,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_fsDestroyScanner",
+      "address": "0x3e13",
+      "size": 22,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_fsInitExtensions",
+      "address": "0x3e29",
+      "size": 224,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_fsCancelScan",
+      "address": "0x3f09",
+      "size": 10,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZN7StringTIcE9SetLengthEi",
+      "address": "0x3f13",
+      "size": 18,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZN7StringTIcE3AddEPKci",
+      "address": "0x3f25",
+      "size": 134,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_fsScanFolders",
+      "address": "0x3fab",
+      "size": 358,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_Z13GetFolderPathP7_JNIEnvP8_jobjectR7StringTIcE",
+      "address": "0x5bad",
+      "size": 88,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_fsScanPictures",
+      "address": "0x4111",
+      "size": 792,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "g_cchSDPath",
+      "address": "0x9004",
+      "size": 4,
+      "binding": 1,
+      "type": 1,
+      "visibility": 0,
+      "section_index": 16
+    },
+    {
+      "name": "g_szSDPath",
+      "address": "0x9008",
+      "size": 1021,
+      "binding": 1,
+      "type": 1,
+      "visibility": 0,
+      "section_index": 16
+    },
+    {
+      "name": "_ZN7_JNIEnv17GetStringUTFCharsEP8_jstringPh",
+      "address": "0x4585",
+      "size": 14,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZN7_JNIEnv21ReleaseStringUTFCharsEP8_jstringPKc",
+      "address": "0x4593",
+      "size": 14,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_fuSocketPair",
+      "address": "0x45a1",
+      "size": 68,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_fuGetFileSize",
+      "address": "0x45e5",
+      "size": 64,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_fuGetFileTime",
+      "address": "0x4625",
+      "size": 54,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__aeabi_lmul",
+      "address": "0x6595",
+      "size": 94,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_fuGetAvailBytes",
+      "address": "0x465b",
+      "size": 76,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_fuCopyFD",
+      "address": "0x46a7",
+      "size": 22,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_fuCopyFile",
+      "address": "0x46bd",
+      "size": 124,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_fuHasNoMedia",
+      "address": "0x4739",
+      "size": 40,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_Z18ff_lzw_decode_initP8LZWStatePKhii",
+      "address": "0x4a81",
+      "size": 116,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_Z13ff_lzw_decodeP8LZWStatePhi",
+      "address": "0x4af5",
+      "size": 412,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZN8GifImage11DecodeFrameEiPh",
+      "address": "0x4c91",
+      "size": 360,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZN8GifImage15BuildColorTableEPKhi",
+      "address": "0x4df9",
+      "size": 146,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZNK8GifImage15GetSubBlocksLenEj",
+      "address": "0x4e8b",
+      "size": 74,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZNK8GifImage12GetNextBlockEv",
+      "address": "0x4ed5",
+      "size": 146,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZNK8GifImage15GetNextBlockLenEv",
+      "address": "0x4f67",
+      "size": 202,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZN8GifImage13FindNextFrameEv",
+      "address": "0x5031",
+      "size": 604,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_Z7gifInitv",
+      "address": "0x528d",
+      "size": 108,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "s_getInfo",
+      "address": "0x9410",
+      "size": 4,
+      "binding": 1,
+      "type": 1,
+      "visibility": 0,
+      "section_index": 17
+    },
+    {
+      "name": "s_lockPixels",
+      "address": "0x940c",
+      "size": 4,
+      "binding": 1,
+      "type": 1,
+      "visibility": 0,
+      "section_index": 17
+    },
+    {
+      "name": "s_unlockPixels",
+      "address": "0x9408",
+      "size": 4,
+      "binding": 1,
+      "type": 1,
+      "visibility": 0,
+      "section_index": 17
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_gifAllocBuffer",
+      "address": "0x52f9",
+      "size": 10,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_gifFreeBuffer",
+      "address": "0x5303",
+      "size": 10,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_gifGetDuration",
+      "address": "0x530d",
+      "size": 32,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_gifGetFrameCount",
+      "address": "0x532d",
+      "size": 16,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_gifGetImageWidth",
+      "address": "0x533d",
+      "size": 32,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_gifGetImageHeight",
+      "address": "0x535d",
+      "size": 32,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_gifSetBkColor",
+      "address": "0x537d",
+      "size": 22,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_gifDecodeFrame",
+      "address": "0x5393",
+      "size": 80,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__aeabi_uidiv",
+      "address": "0x5c19",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_gifDrawFrame",
+      "address": "0x53e5",
+      "size": 212,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__aeabi_idiv",
+      "address": "0x5cad",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_gifDrawFrame2",
+      "address": "0x54b9",
+      "size": 144,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZN6ArrayTIN8GifImage5FrameEE9RemoveAllEv",
+      "address": "0x5549",
+      "size": 24,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZN8GifImage5CloseEv",
+      "address": "0x5561",
+      "size": 270,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_gifOpenFD",
+      "address": "0x5671",
+      "size": 612,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_gifClose",
+      "address": "0x58d5",
+      "size": 28,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZN7_JNIEnv9FindClassEPKc",
+      "address": "0x58f1",
+      "size": 10,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZN7_JNIEnv9NewObjectEP7_jclassP10_jmethodIDz",
+      "address": "0x58fb",
+      "size": 26,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZN7_JNIEnv11GetMethodIDEP7_jclassPKcS3_",
+      "address": "0x5915",
+      "size": 12,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_ZN7_JNIEnv16CallObjectMethodEP8_jobjectP10_jmethodIDz",
+      "address": "0x5921",
+      "size": 28,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_init",
+      "address": "0x593d",
+      "size": 320,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "g_cInteger",
+      "address": "0x9424",
+      "size": 4,
+      "binding": 1,
+      "type": 1,
+      "visibility": 0,
+      "section_index": 17
+    },
+    {
+      "name": "g_mIntegerInit",
+      "address": "0x9420",
+      "size": 4,
+      "binding": 1,
+      "type": 1,
+      "visibility": 0,
+      "section_index": 17
+    },
+    {
+      "name": "g_cDouble",
+      "address": "0x941c",
+      "size": 4,
+      "binding": 1,
+      "type": 1,
+      "visibility": 0,
+      "section_index": 17
+    },
+    {
+      "name": "g_mDoubleInit",
+      "address": "0x9418",
+      "size": 4,
+      "binding": 1,
+      "type": 1,
+      "visibility": 0,
+      "section_index": 17
+    },
+    {
+      "name": "g_mFileGetPath",
+      "address": "0x9414",
+      "size": 4,
+      "binding": 1,
+      "type": 1,
+      "visibility": 0,
+      "section_index": 17
+    },
+    {
+      "name": "_ZN6ArrayTIcE10GrowBufferEi",
+      "address": "0x5b09",
+      "size": 74,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_Z14AddSlashToPathPKcR7StringTIcE",
+      "address": "0x5b55",
+      "size": 88,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__udivsi3",
+      "address": "0x5c19",
+      "size": 128,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__aeabi_idiv0",
+      "address": "0x6584",
+      "size": 16,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__aeabi_uidivmod",
+      "address": "0x5c99",
+      "size": 18,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__divsi3",
+      "address": "0x5cad",
+      "size": 156,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__aeabi_drsub",
+      "address": "0x5d5c",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__subdf3",
+      "address": "0x5d64",
+      "size": 688,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__aeabi_dsub",
+      "address": "0x5d64",
+      "size": 688,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__adddf3",
+      "address": "0x5d68",
+      "size": 684,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__aeabi_dadd",
+      "address": "0x5d68",
+      "size": 684,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__floatunsidf",
+      "address": "0x6014",
+      "size": 36,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__aeabi_ui2d",
+      "address": "0x6014",
+      "size": 36,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__floatsidf",
+      "address": "0x6038",
+      "size": 40,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__extendsfdf2",
+      "address": "0x6060",
+      "size": 64,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__floatundidf",
+      "address": "0x60a0",
+      "size": 116,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__aeabi_ul2d",
+      "address": "0x60a0",
+      "size": 116,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__floatdidf",
+      "address": "0x60b4",
+      "size": 96,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__aeabi_l2d",
+      "address": "0x60b4",
+      "size": 96,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__muldf3",
+      "address": "0x6114",
+      "size": 620,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__aeabi_dmul",
+      "address": "0x6114",
+      "size": 620,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__divdf3",
+      "address": "0x6380",
+      "size": 516,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__aeabi_ldiv0",
+      "address": "0x6584",
+      "size": 16,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__muldi3",
+      "address": "0x6595",
+      "size": 94,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__aeabi_unwind_cpp_pr2",
+      "address": "0x6d1d",
+      "size": 10,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__gnu_Unwind_Restore_VFP_D",
+      "address": "0x6f98",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__gnu_Unwind_Restore_VFP",
+      "address": "0x6f88",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__gnu_Unwind_Restore_VFP_D_16_to_31",
+      "address": "0x6fa8",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__gnu_Unwind_Restore_WMMXD",
+      "address": "0x6fb8",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__gnu_Unwind_Restore_WMMXC",
+      "address": "0x7040",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "restore_core_regs",
+      "address": "0x6f74",
+      "size": 20,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_Unwind_GetCFA",
+      "address": "0x68ad",
+      "size": 4,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__gnu_Unwind_RaiseException",
+      "address": "0x68b1",
+      "size": 78,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__gnu_Unwind_ForcedUnwind",
+      "address": "0x68ff",
+      "size": 20,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__gnu_Unwind_Resume",
+      "address": "0x6913",
+      "size": 68,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__gnu_Unwind_Resume_or_Rethrow",
+      "address": "0x6957",
+      "size": 26,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_Unwind_Complete",
+      "address": "0x6971",
+      "size": 2,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_Unwind_DeleteException",
+      "address": "0x6973",
+      "size": 16,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_Unwind_VRS_Get",
+      "address": "0x6983",
+      "size": 52,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_Unwind_VRS_Set",
+      "address": "0x69cd",
+      "size": 52,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__gnu_Unwind_Backtrace",
+      "address": "0x6a19",
+      "size": 112,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__gnu_unwind_execute",
+      "address": "0x7195",
+      "size": 656,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_Unwind_VRS_Pop",
+      "address": "0x6d27",
+      "size": 590,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__gnu_Unwind_Save_WMMXD",
+      "address": "0x6ffc",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__gnu_Unwind_Save_WMMXC",
+      "address": "0x7054",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__gnu_Unwind_Save_VFP_D",
+      "address": "0x6fa0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__gnu_Unwind_Save_VFP",
+      "address": "0x6f90",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__gnu_Unwind_Save_VFP_D_16_to_31",
+      "address": "0x6fb0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__restore_core_regs",
+      "address": "0x6f74",
+      "size": 20,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "___Unwind_RaiseException",
+      "address": "0x7068",
+      "size": 42,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_Unwind_RaiseException",
+      "address": "0x7068",
+      "size": 42,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "___Unwind_Resume",
+      "address": "0x7094",
+      "size": 42,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_Unwind_Resume",
+      "address": "0x7094",
+      "size": 42,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "___Unwind_Resume_or_Rethrow",
+      "address": "0x70c0",
+      "size": 42,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_Unwind_Resume_or_Rethrow",
+      "address": "0x70c0",
+      "size": 42,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "___Unwind_ForcedUnwind",
+      "address": "0x70ec",
+      "size": 42,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_Unwind_ForcedUnwind",
+      "address": "0x70ec",
+      "size": 42,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "___Unwind_Backtrace",
+      "address": "0x7118",
+      "size": 42,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_Unwind_Backtrace",
+      "address": "0x7118",
+      "size": 42,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "__gnu_unwind_frame",
+      "address": "0x7425",
+      "size": 38,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_Unwind_GetRegionStart",
+      "address": "0x744b",
+      "size": 10,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_Unwind_GetLanguageSpecificData",
+      "address": "0x7455",
+      "size": 20,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_Unwind_GetDataRelBase",
+      "address": "0x7469",
+      "size": 6,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_Unwind_GetTextRelBase",
+      "address": "0x746f",
+      "size": 6,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 8
+    },
+    {
+      "name": "_edata",
+      "address": "0x9408",
+      "size": 0,
+      "binding": 1,
+      "type": 0,
+      "visibility": 0,
+      "section_index": 65521
+    },
+    {
+      "name": "__bss_start",
+      "address": "0x9408",
+      "size": 0,
+      "binding": 1,
+      "type": 0,
+      "visibility": 0,
+      "section_index": 65521
+    },
+    {
+      "name": "_end",
+      "address": "0x9428",
+      "size": 0,
+      "binding": 1,
+      "type": 0,
+      "visibility": 0,
+      "section_index": 65521
+    }
+  ],
+  "imports": [
+    {
+      "name": "__cxa_finalize",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "__cxa_atexit",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "realloc",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "lseek",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "read",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "free",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "_ZdlPv",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "close",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "memcpy",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "_Znwj",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "calloc",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "__stack_chk_fail",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "__stack_chk_guard",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 1,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "malloc",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "dup",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "write",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "memset",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "strlen",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "opendir",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "readdir",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "stat",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "closedir",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "access",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "strcpy",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "socketpair",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "statfs",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "open",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "dlopen",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "dlsym",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "munmap",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "mmap",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "memcmp",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "raise",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "__gnu_Unwind_Find_exidx",
+      "address": "0x0",
+      "size": 0,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "abort",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "__cxa_begin_cleanup",
+      "address": "0x0",
+      "size": 0,
+      "binding": 2,
+      "type": 0,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "__cxa_type_match",
+      "address": "0x0",
+      "size": 0,
+      "binding": 2,
+      "type": 0,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "__cxa_call_unexpected",
+      "address": "0x0",
+      "size": 0,
+      "binding": 2,
+      "type": 0,
+      "visibility": 0,
+      "section_index": 0
+    }
+  ],
+  "symbol_tables": {
+    ".dynsym": [
+      {
+        "name": "",
+        "address": "0x0",
+        "size": 0,
+        "binding": 0,
+        "type": 0,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "__cxa_finalize",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "__cxa_atexit",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "__aeabi_unwind_cpp_pr0",
+        "address": "0x6d09",
+        "size": 10,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_ZN13ExifDirectory7AddLastEv",
+        "address": "0x2bbb",
+        "size": 86,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "realloc",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "_ZNK13ExifDirectory13CalcValueSizeEv",
+        "address": "0x2c11",
+        "size": 34,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_ZN10ExifParser19CheckS3MiniPhotoEOIEi",
+        "address": "0x2c35",
+        "size": 128,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "lseek",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "read",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "_ZN10ExifParser5CloseEv",
+        "address": "0x2cb5",
+        "size": 108,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "free",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "_ZdlPv",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "close",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "_ZNK10ExifParser7FindTagEii",
+        "address": "0x2d21",
+        "size": 48,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_ZN10ExifParser12FillIntEntryEttjPh",
+        "address": "0x2d99",
+        "size": 92,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__gnu_thumb1_case_uqi",
+        "address": "0x5c05",
+        "size": 18,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_ZN10ExifParser10RebuildTagER7ExifTagPhRS2_Rj",
+        "address": "0x2df5",
+        "size": 120,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "memcpy",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "_ZNK10ExifParser6Get32UEPKh",
+        "address": "0x2e6d",
+        "size": 44,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_ZN10ExifParser11RebuildExifEv",
+        "address": "0x2f09",
+        "size": 700,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_Znwj",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "calloc",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "__stack_chk_fail",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "__stack_chk_guard",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 1,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "_ZNK10ExifParser6Get32SEPKh",
+        "address": "0x31c5",
+        "size": 48,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_ZNK10ExifParser11GetIntValueERK7ExifTag",
+        "address": "0x31f5",
+        "size": 80,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__aeabi_unwind_cpp_pr1",
+        "address": "0x6d13",
+        "size": 10,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_ZN10ExifParser8ParseIFDEPKhS1_S1_ii",
+        "address": "0x3245",
+        "size": 560,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_ZN10ExifParser14ParseExifOrXmpEiij",
+        "address": "0x3475",
+        "size": 396,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "malloc",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "_ZN10ExifParser6OpenFDEib",
+        "address": "0x3601",
+        "size": 476,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "dup",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "__aeabi_i2d",
+        "address": "0x6038",
+        "size": 40,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__aeabi_ddiv",
+        "address": "0x6380",
+        "size": 516,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__aeabi_f2d",
+        "address": "0x6060",
+        "size": 64,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_ZNK10ExifParser12GetRealValueEtPKhS1_",
+        "address": "0x37e1",
+        "size": 128,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_ZN10ExifParser8GrowFileEiji",
+        "address": "0x3861",
+        "size": 204,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "write",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "_ZN10ExifParser8SaveExifEijPKhji",
+        "address": "0x392d",
+        "size": 136,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_exifOpenFD",
+        "address": "0x39b5",
+        "size": 98,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "memset",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_exifClose",
+        "address": "0x3a17",
+        "size": 20,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_exifGetInfo",
+        "address": "0x3a2d",
+        "size": 84,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_exifGetThumbnail",
+        "address": "0x3a81",
+        "size": 84,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_exifGetValue",
+        "address": "0x3ad5",
+        "size": 166,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_Z16NewIntegerObjectP7_JNIEnvi",
+        "address": "0x5a7d",
+        "size": 36,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_Z15NewDoubleObjectP7_JNIEnvd",
+        "address": "0x5aa1",
+        "size": 40,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_Z12NewByteArrayP7_JNIEnvPKvi",
+        "address": "0x5ac9",
+        "size": 64,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_exifGet3RealValue",
+        "address": "0x3b7b",
+        "size": 160,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__aeabi_idivmod",
+        "address": "0x5d49",
+        "size": 18,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_exifSetDegrees",
+        "address": "0x3c1d",
+        "size": 204,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_exifSaveTo",
+        "address": "0x3ce9",
+        "size": 70,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_ZN7_JNIEnv14CallVoidMethodEP8_jobjectP10_jmethodIDz",
+        "address": "0x3d2f",
+        "size": 28,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_ZN11FileTypeMap9RemoveAllEv",
+        "address": "0x3d4b",
+        "size": 44,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_ZN11FileScanner11AddToFolderEP7_JNIEnvP8_jobjectPKccRK4stat",
+        "address": "0x3d77",
+        "size": 112,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_fsCreateScanner",
+        "address": "0x3de7",
+        "size": 44,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_fsDestroyScanner",
+        "address": "0x3e13",
+        "size": 22,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_fsInitExtensions",
+        "address": "0x3e29",
+        "size": 224,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "strlen",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_fsCancelScan",
+        "address": "0x3f09",
+        "size": 10,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_ZN7StringTIcE9SetLengthEi",
+        "address": "0x3f13",
+        "size": 18,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_ZN7StringTIcE3AddEPKci",
+        "address": "0x3f25",
+        "size": 134,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_fsScanFolders",
+        "address": "0x3fab",
+        "size": 358,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_Z13GetFolderPathP7_JNIEnvP8_jobjectR7StringTIcE",
+        "address": "0x5bad",
+        "size": 88,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "opendir",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "readdir",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "stat",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "closedir",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_fsScanPictures",
+        "address": "0x4111",
+        "size": 792,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "access",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "g_cchSDPath",
+        "address": "0x9004",
+        "size": 4,
+        "binding": 1,
+        "type": 1,
+        "visibility": 0,
+        "section_index": 16
+      },
+      {
+        "name": "g_szSDPath",
+        "address": "0x9008",
+        "size": 1021,
+        "binding": 1,
+        "type": 1,
+        "visibility": 0,
+        "section_index": 16
+      },
+      {
+        "name": "strcpy",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "_ZN7_JNIEnv17GetStringUTFCharsEP8_jstringPh",
+        "address": "0x4585",
+        "size": 14,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_ZN7_JNIEnv21ReleaseStringUTFCharsEP8_jstringPKc",
+        "address": "0x4593",
+        "size": 14,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_fuSocketPair",
+        "address": "0x45a1",
+        "size": 68,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "socketpair",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_fuGetFileSize",
+        "address": "0x45e5",
+        "size": 64,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_fuGetFileTime",
+        "address": "0x4625",
+        "size": 54,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__aeabi_lmul",
+        "address": "0x6595",
+        "size": 94,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_fuGetAvailBytes",
+        "address": "0x465b",
+        "size": 76,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "statfs",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_fuCopyFD",
+        "address": "0x46a7",
+        "size": 22,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_fuCopyFile",
+        "address": "0x46bd",
+        "size": 124,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "open",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_fuHasNoMedia",
+        "address": "0x4739",
+        "size": 40,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_Z18ff_lzw_decode_initP8LZWStatePKhii",
+        "address": "0x4a81",
+        "size": 116,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_Z13ff_lzw_decodeP8LZWStatePhi",
+        "address": "0x4af5",
+        "size": 412,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_ZN8GifImage11DecodeFrameEiPh",
+        "address": "0x4c91",
+        "size": 360,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_ZN8GifImage15BuildColorTableEPKhi",
+        "address": "0x4df9",
+        "size": 146,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_ZNK8GifImage15GetSubBlocksLenEj",
+        "address": "0x4e8b",
+        "size": 74,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_ZNK8GifImage12GetNextBlockEv",
+        "address": "0x4ed5",
+        "size": 146,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_ZNK8GifImage15GetNextBlockLenEv",
+        "address": "0x4f67",
+        "size": 202,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_ZN8GifImage13FindNextFrameEv",
+        "address": "0x5031",
+        "size": 604,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_Z7gifInitv",
+        "address": "0x528d",
+        "size": 108,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "dlopen",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "dlsym",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "s_getInfo",
+        "address": "0x9410",
+        "size": 4,
+        "binding": 1,
+        "type": 1,
+        "visibility": 0,
+        "section_index": 17
+      },
+      {
+        "name": "s_lockPixels",
+        "address": "0x940c",
+        "size": 4,
+        "binding": 1,
+        "type": 1,
+        "visibility": 0,
+        "section_index": 17
+      },
+      {
+        "name": "s_unlockPixels",
+        "address": "0x9408",
+        "size": 4,
+        "binding": 1,
+        "type": 1,
+        "visibility": 0,
+        "section_index": 17
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_gifAllocBuffer",
+        "address": "0x52f9",
+        "size": 10,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_gifFreeBuffer",
+        "address": "0x5303",
+        "size": 10,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_gifGetDuration",
+        "address": "0x530d",
+        "size": 32,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_gifGetFrameCount",
+        "address": "0x532d",
+        "size": 16,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_gifGetImageWidth",
+        "address": "0x533d",
+        "size": 32,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_gifGetImageHeight",
+        "address": "0x535d",
+        "size": 32,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_gifSetBkColor",
+        "address": "0x537d",
+        "size": 22,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_gifDecodeFrame",
+        "address": "0x5393",
+        "size": 80,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__aeabi_uidiv",
+        "address": "0x5c19",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_gifDrawFrame",
+        "address": "0x53e5",
+        "size": 212,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__aeabi_idiv",
+        "address": "0x5cad",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_gifDrawFrame2",
+        "address": "0x54b9",
+        "size": 144,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_ZN6ArrayTIN8GifImage5FrameEE9RemoveAllEv",
+        "address": "0x5549",
+        "size": 24,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_ZN8GifImage5CloseEv",
+        "address": "0x5561",
+        "size": 270,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "munmap",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_gifOpenFD",
+        "address": "0x5671",
+        "size": 612,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "mmap",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "memcmp",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_gifClose",
+        "address": "0x58d5",
+        "size": 28,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_ZN7_JNIEnv9FindClassEPKc",
+        "address": "0x58f1",
+        "size": 10,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_ZN7_JNIEnv9NewObjectEP7_jclassP10_jmethodIDz",
+        "address": "0x58fb",
+        "size": 26,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_ZN7_JNIEnv11GetMethodIDEP7_jclassPKcS3_",
+        "address": "0x5915",
+        "size": 12,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_ZN7_JNIEnv16CallObjectMethodEP8_jobjectP10_jmethodIDz",
+        "address": "0x5921",
+        "size": 28,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_init",
+        "address": "0x593d",
+        "size": 320,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "g_cInteger",
+        "address": "0x9424",
+        "size": 4,
+        "binding": 1,
+        "type": 1,
+        "visibility": 0,
+        "section_index": 17
+      },
+      {
+        "name": "g_mIntegerInit",
+        "address": "0x9420",
+        "size": 4,
+        "binding": 1,
+        "type": 1,
+        "visibility": 0,
+        "section_index": 17
+      },
+      {
+        "name": "g_cDouble",
+        "address": "0x941c",
+        "size": 4,
+        "binding": 1,
+        "type": 1,
+        "visibility": 0,
+        "section_index": 17
+      },
+      {
+        "name": "g_mDoubleInit",
+        "address": "0x9418",
+        "size": 4,
+        "binding": 1,
+        "type": 1,
+        "visibility": 0,
+        "section_index": 17
+      },
+      {
+        "name": "g_mFileGetPath",
+        "address": "0x9414",
+        "size": 4,
+        "binding": 1,
+        "type": 1,
+        "visibility": 0,
+        "section_index": 17
+      },
+      {
+        "name": "_ZN6ArrayTIcE10GrowBufferEi",
+        "address": "0x5b09",
+        "size": 74,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_Z14AddSlashToPathPKcR7StringTIcE",
+        "address": "0x5b55",
+        "size": 88,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__udivsi3",
+        "address": "0x5c19",
+        "size": 128,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__aeabi_idiv0",
+        "address": "0x6584",
+        "size": 16,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__aeabi_uidivmod",
+        "address": "0x5c99",
+        "size": 18,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__divsi3",
+        "address": "0x5cad",
+        "size": 156,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__aeabi_drsub",
+        "address": "0x5d5c",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__subdf3",
+        "address": "0x5d64",
+        "size": 688,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__aeabi_dsub",
+        "address": "0x5d64",
+        "size": 688,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__adddf3",
+        "address": "0x5d68",
+        "size": 684,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__aeabi_dadd",
+        "address": "0x5d68",
+        "size": 684,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__floatunsidf",
+        "address": "0x6014",
+        "size": 36,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__aeabi_ui2d",
+        "address": "0x6014",
+        "size": 36,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__floatsidf",
+        "address": "0x6038",
+        "size": 40,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__extendsfdf2",
+        "address": "0x6060",
+        "size": 64,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__floatundidf",
+        "address": "0x60a0",
+        "size": 116,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__aeabi_ul2d",
+        "address": "0x60a0",
+        "size": 116,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__floatdidf",
+        "address": "0x60b4",
+        "size": 96,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__aeabi_l2d",
+        "address": "0x60b4",
+        "size": 96,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__muldf3",
+        "address": "0x6114",
+        "size": 620,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__aeabi_dmul",
+        "address": "0x6114",
+        "size": 620,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__divdf3",
+        "address": "0x6380",
+        "size": 516,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__aeabi_ldiv0",
+        "address": "0x6584",
+        "size": 16,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "raise",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "__muldi3",
+        "address": "0x6595",
+        "size": 94,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__aeabi_unwind_cpp_pr2",
+        "address": "0x6d1d",
+        "size": 10,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__gnu_Unwind_Find_exidx",
+        "address": "0x0",
+        "size": 0,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "__gnu_Unwind_Restore_VFP_D",
+        "address": "0x6f98",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__gnu_Unwind_Restore_VFP",
+        "address": "0x6f88",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__gnu_Unwind_Restore_VFP_D_16_to_31",
+        "address": "0x6fa8",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__gnu_Unwind_Restore_WMMXD",
+        "address": "0x6fb8",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__gnu_Unwind_Restore_WMMXC",
+        "address": "0x7040",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "abort",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "restore_core_regs",
+        "address": "0x6f74",
+        "size": 20,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_Unwind_GetCFA",
+        "address": "0x68ad",
+        "size": 4,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__gnu_Unwind_RaiseException",
+        "address": "0x68b1",
+        "size": 78,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__gnu_Unwind_ForcedUnwind",
+        "address": "0x68ff",
+        "size": 20,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__gnu_Unwind_Resume",
+        "address": "0x6913",
+        "size": 68,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__gnu_Unwind_Resume_or_Rethrow",
+        "address": "0x6957",
+        "size": 26,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_Unwind_Complete",
+        "address": "0x6971",
+        "size": 2,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_Unwind_DeleteException",
+        "address": "0x6973",
+        "size": 16,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_Unwind_VRS_Get",
+        "address": "0x6983",
+        "size": 52,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_Unwind_VRS_Set",
+        "address": "0x69cd",
+        "size": 52,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__gnu_Unwind_Backtrace",
+        "address": "0x6a19",
+        "size": 112,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__cxa_begin_cleanup",
+        "address": "0x0",
+        "size": 0,
+        "binding": 2,
+        "type": 0,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "__cxa_type_match",
+        "address": "0x0",
+        "size": 0,
+        "binding": 2,
+        "type": 0,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "__gnu_unwind_execute",
+        "address": "0x7195",
+        "size": 656,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__cxa_call_unexpected",
+        "address": "0x0",
+        "size": 0,
+        "binding": 2,
+        "type": 0,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "_Unwind_VRS_Pop",
+        "address": "0x6d27",
+        "size": 590,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__gnu_Unwind_Save_WMMXD",
+        "address": "0x6ffc",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__gnu_Unwind_Save_WMMXC",
+        "address": "0x7054",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__gnu_Unwind_Save_VFP_D",
+        "address": "0x6fa0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__gnu_Unwind_Save_VFP",
+        "address": "0x6f90",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__gnu_Unwind_Save_VFP_D_16_to_31",
+        "address": "0x6fb0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__restore_core_regs",
+        "address": "0x6f74",
+        "size": 20,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "___Unwind_RaiseException",
+        "address": "0x7068",
+        "size": 42,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_Unwind_RaiseException",
+        "address": "0x7068",
+        "size": 42,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "___Unwind_Resume",
+        "address": "0x7094",
+        "size": 42,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_Unwind_Resume",
+        "address": "0x7094",
+        "size": 42,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "___Unwind_Resume_or_Rethrow",
+        "address": "0x70c0",
+        "size": 42,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_Unwind_Resume_or_Rethrow",
+        "address": "0x70c0",
+        "size": 42,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "___Unwind_ForcedUnwind",
+        "address": "0x70ec",
+        "size": 42,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_Unwind_ForcedUnwind",
+        "address": "0x70ec",
+        "size": 42,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "___Unwind_Backtrace",
+        "address": "0x7118",
+        "size": 42,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_Unwind_Backtrace",
+        "address": "0x7118",
+        "size": 42,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "__gnu_unwind_frame",
+        "address": "0x7425",
+        "size": 38,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_Unwind_GetRegionStart",
+        "address": "0x744b",
+        "size": 10,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_Unwind_GetLanguageSpecificData",
+        "address": "0x7455",
+        "size": 20,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_Unwind_GetDataRelBase",
+        "address": "0x7469",
+        "size": 6,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_Unwind_GetTextRelBase",
+        "address": "0x746f",
+        "size": 6,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 8
+      },
+      {
+        "name": "_edata",
+        "address": "0x9408",
+        "size": 0,
+        "binding": 1,
+        "type": 0,
+        "visibility": 0,
+        "section_index": 65521
+      },
+      {
+        "name": "__bss_start",
+        "address": "0x9408",
+        "size": 0,
+        "binding": 1,
+        "type": 0,
+        "visibility": 0,
+        "section_index": 65521
+      },
+      {
+        "name": "_end",
+        "address": "0x9428",
+        "size": 0,
+        "binding": 1,
+        "type": 0,
+        "visibility": 0,
+        "section_index": 65521
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+; Independent Ghidra disassembly; NewObject
+00018520	8d6424e4	LEA ESP,[ESP + -0x1c]
+00018524	8b442420	MOV EAX,dword ptr [ESP + 0x20]
+00018528	8d4c242c	LEA ECX,[ESP + 0x2c]
+0001852c	8b10	MOV EDX,dword ptr [EAX]
+0001852e	894c240c	MOV dword ptr [ESP + 0xc],ECX
+00018532	8b4c2428	MOV ECX,dword ptr [ESP + 0x28]
+00018536	890424	MOV dword ptr [ESP],EAX
+00018539	894c2408	MOV dword ptr [ESP + 0x8],ECX
+0001853d	8b4c2424	MOV ECX,dword ptr [ESP + 0x24]
+00018541	894c2404	MOV dword ptr [ESP + 0x4],ECX
+00018545	ff5274	CALL dword ptr [EDX + 0x74]
+00018548	8d64241c	LEA ESP,[ESP + 0x1c]
+0001854c	c3	RET

@@ -1,0 +1,19 @@
+; Independent Ghidra disassembly; NewIntegerObject
+000189d0	53	PUSH EBX
+000189d1	e8958dffff	CALL 0x0001176b
+000189d6	81c3a2250000	ADD EBX,0x25a2
+000189dc	8d6424e8	LEA ESP,[ESP + -0x18]
+000189e0	8b442424	MOV EAX,dword ptr [ESP + 0x24]
+000189e4	8944240c	MOV dword ptr [ESP + 0xc],EAX
+000189e8	8b83f0ffffff	MOV EAX,dword ptr [EBX + 0xfffffff0]
+000189ee	8b00	MOV EAX,dword ptr [EAX]
+000189f0	89442408	MOV dword ptr [ESP + 0x8],EAX
+000189f4	8b83ecffffff	MOV EAX,dword ptr [EBX + 0xffffffec]
+000189fa	8b00	MOV EAX,dword ptr [EAX]
+000189fc	89442404	MOV dword ptr [ESP + 0x4],EAX
+00018a00	8b442420	MOV EAX,dword ptr [ESP + 0x20]
+00018a04	890424	MOV dword ptr [ESP],EAX
+00018a07	e814fbffff	CALL 0x00018520
+00018a0c	8d642418	LEA ESP,[ESP + 0x18]
+00018a10	5b	POP EBX
+00018a11	c3	RET

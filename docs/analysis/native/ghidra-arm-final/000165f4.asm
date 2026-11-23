@@ -1,0 +1,13 @@
+; Independent Ghidra disassembly; FUN_000165f4
+000165f4	0368	ldr r3,[r0,#0x0]
+000165f6	00b5	push {lr}
+000165f8	5a00	lsls r2,r3,#0x1
+000165fa	03d5	bpl 0x00016604
+000165fc	8022	movs r2,#0x80
+000165fe	1206	lsls r2,r2,#0x18
+00016600	1343	orrs r3,r2
+00016602	01e0	b 0x00016608
+00016604	5b00	lsls r3,r3,#0x1
+00016606	5b08	lsrs r3,r3,#0x1
+00016608	c018	adds r0,r0,r3
+0001660a	00bd	pop {pc}

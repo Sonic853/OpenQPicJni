@@ -1,0 +1,10 @@
+; Independent Ghidra disassembly; __aeabi_ui2d
+00016014	000030e3	teq r0,#0x0
+00016018	0010a003	moveq r1,#0x0
+0001601c	1eff2f01	bxeq lr
+00016020	30402de9	stmdb sp!,{r4,r5,lr}
+00016024	014ba0e3	mov r4,#0x400
+00016028	324084e2	add r4,r4,#0x32
+0001602c	0050a0e3	mov r5,#0x0
+00016030	0010a0e3	mov r1,#0x0
+00016034	9dffffea	b 0x00015eb0

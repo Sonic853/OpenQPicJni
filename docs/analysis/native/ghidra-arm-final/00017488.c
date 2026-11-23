@@ -1,0 +1,14 @@
+/* Ghidra pseudocode; not original source. lseek */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+__off_t lseek(int __fd,__off_t __offset,int __whence)
+
+{
+  __off_t _Var1;
+  
+  _Var1 = (*(read + DAT_00017490))(__fd);
+  return _Var1;
+}
+
+

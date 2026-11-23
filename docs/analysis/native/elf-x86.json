@@ -1,0 +1,2009 @@
+{
+  "path": "D:\\Git\\OpenPic\\analysis\\extracted\\lib\\x86\\libqpicjni156.so",
+  "sha256": "5277d455bff687ce8749709d22002dc84fcdbde951a9290c2e26fbaa268823df",
+  "size": 43152,
+  "machine": 3,
+  "entry": "0x0",
+  "sections": [
+    {
+      "name_offset": 0,
+      "type": 0,
+      "flags": 0,
+      "address": 0,
+      "offset": 0,
+      "size": 0,
+      "link": 0,
+      "info": 0,
+      "alignment": 0,
+      "entry_size": 0,
+      "name": ""
+    },
+    {
+      "name_offset": 11,
+      "type": 11,
+      "flags": 2,
+      "address": 276,
+      "offset": 276,
+      "size": 1536,
+      "link": 2,
+      "info": 1,
+      "alignment": 4,
+      "entry_size": 16,
+      "name": ".dynsym"
+    },
+    {
+      "name_offset": 19,
+      "type": 3,
+      "flags": 2,
+      "address": 1812,
+      "offset": 1812,
+      "size": 2479,
+      "link": 0,
+      "info": 0,
+      "alignment": 1,
+      "entry_size": 0,
+      "name": ".dynstr"
+    },
+    {
+      "name_offset": 27,
+      "type": 5,
+      "flags": 2,
+      "address": 4292,
+      "offset": 4292,
+      "size": 660,
+      "link": 1,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 4,
+      "name": ".hash"
+    },
+    {
+      "name_offset": 33,
+      "type": 9,
+      "flags": 2,
+      "address": 4952,
+      "offset": 4952,
+      "size": 104,
+      "link": 1,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 8,
+      "name": ".rel.dyn"
+    },
+    {
+      "name_offset": 42,
+      "type": 9,
+      "flags": 2,
+      "address": 5056,
+      "offset": 5056,
+      "size": 248,
+      "link": 1,
+      "info": 6,
+      "alignment": 4,
+      "entry_size": 8,
+      "name": ".rel.plt"
+    },
+    {
+      "name_offset": 46,
+      "type": 1,
+      "flags": 6,
+      "address": 5312,
+      "offset": 5312,
+      "size": 512,
+      "link": 0,
+      "info": 0,
+      "alignment": 16,
+      "entry_size": 4,
+      "name": ".plt"
+    },
+    {
+      "name_offset": 51,
+      "type": 1,
+      "flags": 6,
+      "address": 5824,
+      "offset": 5824,
+      "size": 30138,
+      "link": 0,
+      "info": 0,
+      "alignment": 16,
+      "entry_size": 0,
+      "name": ".text"
+    },
+    {
+      "name_offset": 57,
+      "type": 1,
+      "flags": 2,
+      "address": 35968,
+      "offset": 35968,
+      "size": 802,
+      "link": 0,
+      "info": 0,
+      "alignment": 32,
+      "entry_size": 0,
+      "name": ".rodata"
+    },
+    {
+      "name_offset": 65,
+      "type": 1,
+      "flags": 2,
+      "address": 36772,
+      "offset": 36772,
+      "size": 3196,
+      "link": 0,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 0,
+      "name": ".eh_frame"
+    },
+    {
+      "name_offset": 75,
+      "type": 1,
+      "flags": 2,
+      "address": 39968,
+      "offset": 39968,
+      "size": 476,
+      "link": 0,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 0,
+      "name": ".eh_frame_hdr"
+    },
+    {
+      "name_offset": 89,
+      "type": 15,
+      "flags": 3,
+      "address": 44608,
+      "offset": 40512,
+      "size": 8,
+      "link": 0,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 0,
+      "name": ".fini_array"
+    },
+    {
+      "name_offset": 101,
+      "type": 14,
+      "flags": 3,
+      "address": 44616,
+      "offset": 40520,
+      "size": 4,
+      "link": 0,
+      "info": 0,
+      "alignment": 1,
+      "entry_size": 0,
+      "name": ".init_array"
+    },
+    {
+      "name_offset": 113,
+      "type": 6,
+      "flags": 3,
+      "address": 44620,
+      "offset": 40524,
+      "size": 256,
+      "link": 2,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 8,
+      "name": ".dynamic"
+    },
+    {
+      "name_offset": 122,
+      "type": 1,
+      "flags": 3,
+      "address": 44876,
+      "offset": 40780,
+      "size": 44,
+      "link": 0,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 0,
+      "name": ".got"
+    },
+    {
+      "name_offset": 127,
+      "type": 1,
+      "flags": 3,
+      "address": 44920,
+      "offset": 40824,
+      "size": 136,
+      "link": 0,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 0,
+      "name": ".got.plt"
+    },
+    {
+      "name_offset": 136,
+      "type": 1,
+      "flags": 3,
+      "address": 45056,
+      "offset": 40960,
+      "size": 1088,
+      "link": 0,
+      "info": 0,
+      "alignment": 32,
+      "entry_size": 0,
+      "name": ".data"
+    },
+    {
+      "name_offset": 142,
+      "type": 8,
+      "flags": 3,
+      "address": 46144,
+      "offset": 42048,
+      "size": 32,
+      "link": 0,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 0,
+      "name": ".bss"
+    },
+    {
+      "name_offset": 147,
+      "type": 1,
+      "flags": 48,
+      "address": 0,
+      "offset": 42048,
+      "size": 53,
+      "link": 0,
+      "info": 0,
+      "alignment": 1,
+      "entry_size": 1,
+      "name": ".comment"
+    },
+    {
+      "name_offset": 156,
+      "type": 7,
+      "flags": 0,
+      "address": 0,
+      "offset": 42104,
+      "size": 28,
+      "link": 0,
+      "info": 0,
+      "alignment": 4,
+      "entry_size": 0,
+      "name": ".note.gnu.gold-version"
+    },
+    {
+      "name_offset": 1,
+      "type": 3,
+      "flags": 0,
+      "address": 0,
+      "offset": 42132,
+      "size": 179,
+      "link": 0,
+      "info": 0,
+      "alignment": 1,
+      "entry_size": 0,
+      "name": ".shstrtab"
+    }
+  ],
+  "exports": [
+    {
+      "name": "_ZN10ExifParser8ParseIFDEPKhS1_S1_ii",
+      "address": "0x1780",
+      "size": 2985,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "_ZN10ExifParser6OpenFDEib",
+      "address": "0x2330",
+      "size": 1949,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "_ZN10ExifParser11RebuildExifEv",
+      "address": "0x2ad0",
+      "size": 3193,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "_ZN10ExifParser8GrowFileEiji",
+      "address": "0x3750",
+      "size": 388,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_exifOpenFD",
+      "address": "0x38e0",
+      "size": 480,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_exifClose",
+      "address": "0x3ac0",
+      "size": 225,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_exifGetInfo",
+      "address": "0x3bb0",
+      "size": 116,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_exifGetThumbnail",
+      "address": "0x3c30",
+      "size": 124,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_exifGetValue",
+      "address": "0x3cb0",
+      "size": 1136,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "_Z12NewByteArrayP7_JNIEnvPKvi",
+      "address": "0x8a70",
+      "size": 106,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "_Z15NewDoubleObjectP7_JNIEnvd",
+      "address": "0x8a20",
+      "size": 70,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "_Z16NewIntegerObjectP7_JNIEnvi",
+      "address": "0x89d0",
+      "size": 66,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_exifGet3RealValue",
+      "address": "0x4120",
+      "size": 1396,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_exifSetDegrees",
+      "address": "0x46a0",
+      "size": 659,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_exifSaveTo",
+      "address": "0x4940",
+      "size": 302,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "_ZN7_JNIEnv14CallVoidMethodEP8_jobjectP10_jmethodIDz",
+      "address": "0x4a70",
+      "size": 48,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_fsCreateScanner",
+      "address": "0x4aa0",
+      "size": 173,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_fsDestroyScanner",
+      "address": "0x4b50",
+      "size": 210,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_fsInitExtensions",
+      "address": "0x4c30",
+      "size": 645,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_fsCancelScan",
+      "address": "0x4ec0",
+      "size": 15,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_fsScanFolders",
+      "address": "0x4ed0",
+      "size": 1328,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "_Z13GetFolderPathP7_JNIEnvP8_jobjectR7StringTIcE",
+      "address": "0x8920",
+      "size": 163,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_fsScanPictures",
+      "address": "0x5400",
+      "size": 2777,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "g_cchSDPath",
+      "address": "0xb020",
+      "size": 4,
+      "binding": 1,
+      "type": 1,
+      "visibility": 0,
+      "section_index": 16
+    },
+    {
+      "name": "g_szSDPath",
+      "address": "0xb040",
+      "size": 1021,
+      "binding": 1,
+      "type": 1,
+      "visibility": 0,
+      "section_index": 16
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_fuSocketPair",
+      "address": "0x6130",
+      "size": 137,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_fuGetFileSize",
+      "address": "0x61c0",
+      "size": 146,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_fuGetFileTime",
+      "address": "0x6260",
+      "size": 130,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_fuGetAvailBytes",
+      "address": "0x62f0",
+      "size": 162,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_fuCopyFD",
+      "address": "0x63a0",
+      "size": 26,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_fuCopyFile",
+      "address": "0x63c0",
+      "size": 250,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_fuHasNoMedia",
+      "address": "0x64c0",
+      "size": 88,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "_Z18ff_lzw_decode_initP8LZWStatePKhii",
+      "address": "0x6520",
+      "size": 196,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "_Z13ff_lzw_decodeP8LZWStatePhi",
+      "address": "0x65f0",
+      "size": 635,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "_ZN8GifImage13FindNextFrameEv",
+      "address": "0x6870",
+      "size": 2654,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "_Z7gifInitv",
+      "address": "0x72d0",
+      "size": 179,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "s_getInfo",
+      "address": "0xb448",
+      "size": 4,
+      "binding": 1,
+      "type": 1,
+      "visibility": 0,
+      "section_index": 17
+    },
+    {
+      "name": "s_lockPixels",
+      "address": "0xb444",
+      "size": 4,
+      "binding": 1,
+      "type": 1,
+      "visibility": 0,
+      "section_index": 17
+    },
+    {
+      "name": "s_unlockPixels",
+      "address": "0xb440",
+      "size": 4,
+      "binding": 1,
+      "type": 1,
+      "visibility": 0,
+      "section_index": 17
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_gifAllocBuffer",
+      "address": "0x7390",
+      "size": 34,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_gifFreeBuffer",
+      "address": "0x73c0",
+      "size": 34,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_gifOpenFD",
+      "address": "0x73f0",
+      "size": 1052,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_gifClose",
+      "address": "0x7810",
+      "size": 286,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_gifGetDuration",
+      "address": "0x7930",
+      "size": 19,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_gifGetFrameCount",
+      "address": "0x7950",
+      "size": 19,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_gifGetImageWidth",
+      "address": "0x7970",
+      "size": 19,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_gifGetImageHeight",
+      "address": "0x7990",
+      "size": 19,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_gifSetBkColor",
+      "address": "0x79b0",
+      "size": 16,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_gifDecodeFrame",
+      "address": "0x79c0",
+      "size": 327,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_gifDrawFrame",
+      "address": "0x7b10",
+      "size": 1333,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_gifDrawFrame2",
+      "address": "0x8050",
+      "size": 1221,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "_ZN7_JNIEnv9NewObjectEP7_jclassP10_jmethodIDz",
+      "address": "0x8520",
+      "size": 45,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "_ZN7_JNIEnv16CallObjectMethodEP8_jobjectP10_jmethodIDz",
+      "address": "0x8550",
+      "size": 48,
+      "binding": 2,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "Java_com_alensw_jni_JniUtils_init",
+      "address": "0x8580",
+      "size": 429,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "g_cInteger",
+      "address": "0xb45c",
+      "size": 4,
+      "binding": 1,
+      "type": 1,
+      "visibility": 0,
+      "section_index": 17
+    },
+    {
+      "name": "g_mIntegerInit",
+      "address": "0xb458",
+      "size": 4,
+      "binding": 1,
+      "type": 1,
+      "visibility": 0,
+      "section_index": 17
+    },
+    {
+      "name": "g_cDouble",
+      "address": "0xb454",
+      "size": 4,
+      "binding": 1,
+      "type": 1,
+      "visibility": 0,
+      "section_index": 17
+    },
+    {
+      "name": "g_mDoubleInit",
+      "address": "0xb450",
+      "size": 4,
+      "binding": 1,
+      "type": 1,
+      "visibility": 0,
+      "section_index": 17
+    },
+    {
+      "name": "g_mFileGetPath",
+      "address": "0xb44c",
+      "size": 4,
+      "binding": 1,
+      "type": 1,
+      "visibility": 0,
+      "section_index": 17
+    },
+    {
+      "name": "_Z14AddSlashToPathPKcR7StringTIcE",
+      "address": "0x8730",
+      "size": 491,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 7
+    },
+    {
+      "name": "_edata",
+      "address": "0xb440",
+      "size": 0,
+      "binding": 1,
+      "type": 0,
+      "visibility": 0,
+      "section_index": 65521
+    },
+    {
+      "name": "__bss_start",
+      "address": "0xb440",
+      "size": 0,
+      "binding": 1,
+      "type": 0,
+      "visibility": 0,
+      "section_index": 65521
+    },
+    {
+      "name": "_end",
+      "address": "0xb460",
+      "size": 0,
+      "binding": 1,
+      "type": 0,
+      "visibility": 0,
+      "section_index": 65521
+    }
+  ],
+  "imports": [
+    {
+      "name": "__cxa_finalize",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "__cxa_atexit",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "__stack_chk_fail",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "realloc",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "_Znwj",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "calloc",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "__stack_chk_guard",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 1,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "lseek",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "read",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "dup",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "malloc",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "free",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "memcpy",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "write",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "_ZdlPv",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "close",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "strlen",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "opendir",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "readdir",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "stat",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "closedir",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "access",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "strcpy",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "socketpair",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "statfs",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "open",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "dlopen",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "dlsym",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "mmap",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "memcmp",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "munmap",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    },
+    {
+      "name": "memset",
+      "address": "0x0",
+      "size": 0,
+      "binding": 1,
+      "type": 2,
+      "visibility": 0,
+      "section_index": 0
+    }
+  ],
+  "symbol_tables": {
+    ".dynsym": [
+      {
+        "name": "",
+        "address": "0x0",
+        "size": 0,
+        "binding": 0,
+        "type": 0,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "__cxa_finalize",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "__cxa_atexit",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "__stack_chk_fail",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "_ZN10ExifParser8ParseIFDEPKhS1_S1_ii",
+        "address": "0x1780",
+        "size": 2985,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "realloc",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "_Znwj",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "calloc",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "_ZN10ExifParser6OpenFDEib",
+        "address": "0x2330",
+        "size": 1949,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "__stack_chk_guard",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 1,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "lseek",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "read",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "dup",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "malloc",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "free",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "_ZN10ExifParser11RebuildExifEv",
+        "address": "0x2ad0",
+        "size": 3193,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "memcpy",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "_ZN10ExifParser8GrowFileEiji",
+        "address": "0x3750",
+        "size": 388,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "write",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_exifOpenFD",
+        "address": "0x38e0",
+        "size": 480,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "_ZdlPv",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "close",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_exifClose",
+        "address": "0x3ac0",
+        "size": 225,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_exifGetInfo",
+        "address": "0x3bb0",
+        "size": 116,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_exifGetThumbnail",
+        "address": "0x3c30",
+        "size": 124,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_exifGetValue",
+        "address": "0x3cb0",
+        "size": 1136,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "_Z12NewByteArrayP7_JNIEnvPKvi",
+        "address": "0x8a70",
+        "size": 106,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "_Z15NewDoubleObjectP7_JNIEnvd",
+        "address": "0x8a20",
+        "size": 70,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "_Z16NewIntegerObjectP7_JNIEnvi",
+        "address": "0x89d0",
+        "size": 66,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_exifGet3RealValue",
+        "address": "0x4120",
+        "size": 1396,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_exifSetDegrees",
+        "address": "0x46a0",
+        "size": 659,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_exifSaveTo",
+        "address": "0x4940",
+        "size": 302,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "_ZN7_JNIEnv14CallVoidMethodEP8_jobjectP10_jmethodIDz",
+        "address": "0x4a70",
+        "size": 48,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_fsCreateScanner",
+        "address": "0x4aa0",
+        "size": 173,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_fsDestroyScanner",
+        "address": "0x4b50",
+        "size": 210,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_fsInitExtensions",
+        "address": "0x4c30",
+        "size": 645,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "strlen",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_fsCancelScan",
+        "address": "0x4ec0",
+        "size": 15,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_fsScanFolders",
+        "address": "0x4ed0",
+        "size": 1328,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "_Z13GetFolderPathP7_JNIEnvP8_jobjectR7StringTIcE",
+        "address": "0x8920",
+        "size": 163,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "opendir",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "readdir",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "stat",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "closedir",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_fsScanPictures",
+        "address": "0x5400",
+        "size": 2777,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "g_cchSDPath",
+        "address": "0xb020",
+        "size": 4,
+        "binding": 1,
+        "type": 1,
+        "visibility": 0,
+        "section_index": 16
+      },
+      {
+        "name": "g_szSDPath",
+        "address": "0xb040",
+        "size": 1021,
+        "binding": 1,
+        "type": 1,
+        "visibility": 0,
+        "section_index": 16
+      },
+      {
+        "name": "access",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "strcpy",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_fuSocketPair",
+        "address": "0x6130",
+        "size": 137,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "socketpair",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_fuGetFileSize",
+        "address": "0x61c0",
+        "size": 146,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_fuGetFileTime",
+        "address": "0x6260",
+        "size": 130,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_fuGetAvailBytes",
+        "address": "0x62f0",
+        "size": 162,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "statfs",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_fuCopyFD",
+        "address": "0x63a0",
+        "size": 26,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_fuCopyFile",
+        "address": "0x63c0",
+        "size": 250,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "open",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_fuHasNoMedia",
+        "address": "0x64c0",
+        "size": 88,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "_Z18ff_lzw_decode_initP8LZWStatePKhii",
+        "address": "0x6520",
+        "size": 196,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "_Z13ff_lzw_decodeP8LZWStatePhi",
+        "address": "0x65f0",
+        "size": 635,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "_ZN8GifImage13FindNextFrameEv",
+        "address": "0x6870",
+        "size": 2654,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "_Z7gifInitv",
+        "address": "0x72d0",
+        "size": 179,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "dlopen",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "dlsym",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "s_getInfo",
+        "address": "0xb448",
+        "size": 4,
+        "binding": 1,
+        "type": 1,
+        "visibility": 0,
+        "section_index": 17
+      },
+      {
+        "name": "s_lockPixels",
+        "address": "0xb444",
+        "size": 4,
+        "binding": 1,
+        "type": 1,
+        "visibility": 0,
+        "section_index": 17
+      },
+      {
+        "name": "s_unlockPixels",
+        "address": "0xb440",
+        "size": 4,
+        "binding": 1,
+        "type": 1,
+        "visibility": 0,
+        "section_index": 17
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_gifAllocBuffer",
+        "address": "0x7390",
+        "size": 34,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_gifFreeBuffer",
+        "address": "0x73c0",
+        "size": 34,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_gifOpenFD",
+        "address": "0x73f0",
+        "size": 1052,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "mmap",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "memcmp",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "munmap",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_gifClose",
+        "address": "0x7810",
+        "size": 286,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_gifGetDuration",
+        "address": "0x7930",
+        "size": 19,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_gifGetFrameCount",
+        "address": "0x7950",
+        "size": 19,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_gifGetImageWidth",
+        "address": "0x7970",
+        "size": 19,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_gifGetImageHeight",
+        "address": "0x7990",
+        "size": 19,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_gifSetBkColor",
+        "address": "0x79b0",
+        "size": 16,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_gifDecodeFrame",
+        "address": "0x79c0",
+        "size": 327,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "memset",
+        "address": "0x0",
+        "size": 0,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 0
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_gifDrawFrame",
+        "address": "0x7b10",
+        "size": 1333,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_gifDrawFrame2",
+        "address": "0x8050",
+        "size": 1221,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "_ZN7_JNIEnv9NewObjectEP7_jclassP10_jmethodIDz",
+        "address": "0x8520",
+        "size": 45,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "_ZN7_JNIEnv16CallObjectMethodEP8_jobjectP10_jmethodIDz",
+        "address": "0x8550",
+        "size": 48,
+        "binding": 2,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "Java_com_alensw_jni_JniUtils_init",
+        "address": "0x8580",
+        "size": 429,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "g_cInteger",
+        "address": "0xb45c",
+        "size": 4,
+        "binding": 1,
+        "type": 1,
+        "visibility": 0,
+        "section_index": 17
+      },
+      {
+        "name": "g_mIntegerInit",
+        "address": "0xb458",
+        "size": 4,
+        "binding": 1,
+        "type": 1,
+        "visibility": 0,
+        "section_index": 17
+      },
+      {
+        "name": "g_cDouble",
+        "address": "0xb454",
+        "size": 4,
+        "binding": 1,
+        "type": 1,
+        "visibility": 0,
+        "section_index": 17
+      },
+      {
+        "name": "g_mDoubleInit",
+        "address": "0xb450",
+        "size": 4,
+        "binding": 1,
+        "type": 1,
+        "visibility": 0,
+        "section_index": 17
+      },
+      {
+        "name": "g_mFileGetPath",
+        "address": "0xb44c",
+        "size": 4,
+        "binding": 1,
+        "type": 1,
+        "visibility": 0,
+        "section_index": 17
+      },
+      {
+        "name": "_Z14AddSlashToPathPKcR7StringTIcE",
+        "address": "0x8730",
+        "size": 491,
+        "binding": 1,
+        "type": 2,
+        "visibility": 0,
+        "section_index": 7
+      },
+      {
+        "name": "_edata",
+        "address": "0xb440",
+        "size": 0,
+        "binding": 1,
+        "type": 0,
+        "visibility": 0,
+        "section_index": 65521
+      },
+      {
+        "name": "__bss_start",
+        "address": "0xb440",
+        "size": 0,
+        "binding": 1,
+        "type": 0,
+        "visibility": 0,
+        "section_index": 65521
+      },
+      {
+        "name": "_end",
+        "address": "0xb460",
+        "size": 0,
+        "binding": 1,
+        "type": 0,
+        "visibility": 0,
+        "section_index": 65521
+      }
+    ]
+  }
+}

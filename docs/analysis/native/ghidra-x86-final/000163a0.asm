@@ -1,0 +1,10 @@
+; Independent Ghidra disassembly; Java_com_alensw_jni_JniUtils_fuCopyFD
+000163a0	8b44240c	MOV EAX,dword ptr [ESP + 0xc]
+000163a4	8b542410	MOV EDX,dword ptr [ESP + 0x10]
+000163a8	83f8ff	CMP EAX,-0x1
+000163ab	7503	JNZ 0x000163b0
+000163ad	31c0	XOR EAX,EAX
+000163af	c3	RET
+000163b0	83faff	CMP EDX,-0x1
+000163b3	74f8	JZ 0x000163ad
+000163b5	e9a6fcffff	JMP 0x00016060
