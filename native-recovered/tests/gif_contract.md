@@ -62,3 +62,19 @@ java -Xcheck:jni --add-opens java.base/java.io=ALL-UNNAMED \
 ```
 
 该 JNI 用例先验证 fd 偏移、关闭 fd 后仍可解码、两种通道、透明/背景与缓冲复用，再核对 ImageIO 图像的 `int[]`。本次 Windows 本机已编译该 Java 用例并执行其 `--fixture` 路径；Linux/JVM 的 JNI 调用未在本机执行。原 SO / Android Bitmap 的运行差分由全局 `tests/compare_android.py` 与 `NativeProbe.java` 承担。
+
+### arm64 发布库的加载与像素验证
+
+[`android_gif_smoke.cpp`](android_gif_smoke.cpp) 动态链接**实际发布的 SO**，在 fd 关闭后调用其 GIF 解码、绘制等导出，并校验每个像素和数组尾哨兵。它只模拟 `int[]` 的三个 JNI 访问器，不依赖 ART。以下为 POSIX shell 示例：从 `native-recovered/` 运行，先按上面的 ImageIO 命令生成 `$t/image.gif` 和 `$t/source.rgb`，并用 r28+ 构建 arm64 库。
+
+```sh
+bin="$ANDROID_NDK_HOME/toolchains/llvm/prebuilt/linux-x86_64/bin"
+lib=build/libs/arm64-v8a
+"$bin/aarch64-linux-android23-clang++" -std=c++17 -O2 -static-libstdc++ \
+  tests/android_gif_smoke.cpp -L"$lib" -lqpicjni156 -o "$t/android_gif_smoke"
+adb shell mkdir -p /data/local/tmp/qpic-arm64-smoke
+adb push "$t/android_gif_smoke" "$lib/libqpicjni156.so" "$t/image.gif" "$t/source.rgb" /data/local/tmp/qpic-arm64-smoke/
+adb shell 'cd /data/local/tmp/qpic-arm64-smoke && chmod 755 android_gif_smoke && LD_LIBRARY_PATH=. ./android_gif_smoke image.gif source.rgb 16384'
+```
+
+末尾的 `16384` 要求运行内核确实使用 16 KB 页面；省略它则报告实际页面大小。此次 16 KB AArch64 运行中，两种颜色顺序合计 **53,040** 个像素全部匹配。完整 Android `Bitmap` 和 ART 调用仍使用 `compare_android.py --arm64-port` 对照。

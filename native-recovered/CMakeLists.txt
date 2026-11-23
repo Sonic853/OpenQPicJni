@@ -18,3 +18,7 @@ if(ANDROID OR CMAKE_SYSTEM_NAME STREQUAL "Linux")
     set_property(TARGET qpicjni156 APPEND_STRING PROPERTY LINK_FLAGS
         " -Wl,--version-script=${CMAKE_CURRENT_SOURCE_DIR}/jni/exports.map")
 endif()
+if(ANDROID AND (ANDROID_ABI STREQUAL "arm64-v8a" OR CMAKE_ANDROID_ARCH_ABI STREQUAL "arm64-v8a"))
+    set_property(TARGET qpicjni156 APPEND_STRING PROPERTY LINK_FLAGS
+        " -Wl,-z,max-page-size=16384 -Wl,-z,common-page-size=16384")
+endif()

@@ -9,6 +9,8 @@ import shutil
 import struct
 import subprocess
 
+from elf_layout import arm64_page_layout
+
 
 HERE = Path(__file__).resolve().parent
 PREFIX = "Java_com_alensw_jni_JniUtils_"
@@ -69,42 +71,51 @@ def exported_jni(elf):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--ndk", help="Android NDK directory")
+    p.add_argument("--arm64-ndk", type=Path, help="override --ndk for arm64-v8a only (recommended: r28+)")
     p.add_argument("--abis", nargs="+", choices=MACHINES, default=["armeabi", "x86"])
     p.add_argument("--out", type=Path, default=HERE/"build")
     args = p.parse_args()
-    ndk = ndk_dir(args.ndk).resolve()
-    tool = ndk / ("ndk-build.cmd" if os.name == "nt" else "ndk-build")
-    if not tool.exists():
-        p.error(f"{tool} does not exist; install/select the Android NDK")
-    revision = re.search(r"Pkg.Revision\s*=\s*(\S+)", (ndk/"source.properties").read_text()).group(1)
-    if "armeabi" in args.abis and int(revision.split(".")[0]) > 16:
-        p.error("armeabi needs NDK r16b; newer NDKs cannot build ARMv5. Select another ABI explicitly for a port.")
+    if args.arm64_ndk and "arm64-v8a" not in args.abis:
+        p.error("--arm64-ndk requires arm64-v8a in --abis")
     out = args.out.resolve()
-    for abi in args.abis:
-        # ndk-build removes other ABI directories in NDK_LIBS_OUT on each invocation.
-        # Stage separately and publish the verified outputs together below.
-        staging = out / "stage" / abi
+    stages = {}
+    for abi in dict.fromkeys(args.abis):
+        ndk = ndk_dir((args.arm64_ndk if abi == "arm64-v8a" else None) or args.ndk).resolve()
+        tool = ndk / ("ndk-build.cmd" if os.name == "nt" else "ndk-build")
+        if not tool.exists():
+            p.error(f"{tool} does not exist; install/select the Android NDK")
+        revision = re.search(r"Pkg.Revision\s*=\s*(\S+)", (ndk/"source.properties").read_text()).group(1)
+        if abi == "armeabi" and int(revision.split(".")[0]) > 16:
+            p.error("armeabi needs NDK r16b; supply the modern toolchain with --arm64-ndk instead")
+        # ndk-build cleans sibling ABIs from its staging area. Keep both staging
+        # and objects separate by compiler so switching NDKs cannot reuse old objects.
+        staging = out / "stage" / revision / abi
         subprocess.run([str(tool), "-j" + str(min(8, os.cpu_count() or 1)),
                         "NDK_PROJECT_PATH=.", "APP_BUILD_SCRIPT=jni/Android.mk",
                         "NDK_APPLICATION_MK=jni/Application.mk",
-                        f"NDK_OUT={out / 'obj' / abi}", f"NDK_LIBS_OUT={staging}",
+                        f"NDK_OUT={out / 'obj' / revision / abi}", f"NDK_LIBS_OUT={staging}",
                         "APP_ABI=" + abi], cwd=HERE, check=True)
+        stages[abi] = revision, staging / abi / "libqpicjni156.so"
     methods = expected_methods()
     artifacts = {}
-    for abi in args.abis:
-        staged = out / "stage" / abi / abi / "libqpicjni156.so"
+    for abi, (revision, staged) in stages.items():
         elf = staged.read_bytes()
         ident = (elf[4], struct.unpack_from("<H", elf, 18)[0])
         names = exported_jni(elf)
         if ident != MACHINES[abi] or len(names) != len(methods) or set(names) != methods:
             raise ValueError(f"{abi}: wrong ELF machine/class or JNI exports: {set(names) ^ methods}")
+        layout = arm64_page_layout(elf) if abi == "arm64-v8a" else None
         lib = out / "libs" / abi / staged.name
         lib.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(staged, lib)
         artifacts[abi] = {"path": lib.relative_to(out).as_posix(), "sha256": hashlib.sha256(elf).hexdigest(),
                           "bytes": len(elf), "elf_class": ident[0], "elf_machine": ident[1],
-                          "origin": "recovered JNI source", "jni_exports": sorted(names)}
-    (out/"build-manifest.json").write_text(json.dumps({"ndk": revision, "android_api": 23,
+                          "ndk": revision, "origin": "recovered JNI source", "jni_exports": sorted(names)}
+        if layout is not None:
+            artifacts[abi]["elf_page_layout"] = layout
+    revisions = {revision for revision, _ in stages.values()}
+    (out/"build-manifest.json").write_text(json.dumps({"ndk": revisions.pop() if len(revisions) == 1 else None,
+        "android_api": 23,
         "source_basis": ["armeabi", "x86"], "artifacts": artifacts}, indent=2) + "\n", "utf-8")
     for abi, lib in artifacts.items():
         print(f"{abi}: {lib['bytes']} bytes, 34 JNI exports, SHA-256 {lib['sha256']}")

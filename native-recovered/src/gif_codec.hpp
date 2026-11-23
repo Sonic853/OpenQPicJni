@@ -20,6 +20,9 @@ using Color = std::uint32_t;
 constexpr std::size_t maxFileBytes = 256u * 1024 * 1024;
 constexpr std::size_t maxPixels = 64u * 1024 * 1024;
 constexpr std::size_t maxFrames = 262144;
+// Only offsets into the validated GIF snapshot are narrow (not pointers or fd positions).
+using FileOffset = std::uint32_t;
+static_assert(maxFileBytes <= std::numeric_limits<FileOffset>::max(), "GIF offsets must fit");
 
 inline unsigned le16(const Byte* p) noexcept {
     return p[0] | (unsigned(p[1]) << 8);
@@ -35,7 +38,7 @@ inline bool validHeader(const Byte* p, std::size_t size) noexcept {
 class Cursor {
 public:
     Cursor(const std::vector<Byte>& data, std::size_t start) : bytes(data), pos(start) {}
-    std::size_t offset() const noexcept { return pos; }
+    FileOffset fileOffset() const noexcept { return static_cast<FileOffset>(pos); }
     const Byte* take(std::size_t n) noexcept {
         if (n > bytes.size() - pos) return nullptr;
         const Byte* p = bytes.data() + pos;
@@ -141,7 +144,7 @@ struct Rect {
 };
 
 struct Palette {
-    std::size_t offset = 0;
+    FileOffset offset = 0;
     unsigned size = 0;
 };
 
@@ -152,10 +155,11 @@ struct Control {
 struct Frame {
     Rect rect;
     Control control;
-    Palette palette;
-    std::size_t dataBegin = 0, dataEnd = 0;
+    Palette localPalette; // size zero selects the image's shared global table
+    FileOffset dataBegin = 0, dataEnd = 0;
     bool interlaced = false, clearBefore = false;
 };
+static_assert(sizeof(Frame) <= 48, "keep the frame index compact on 64-bit hosts");
 
 struct Surface {
     Byte* data;
@@ -166,10 +170,7 @@ struct Surface {
         return data && w && h && w <= width && h <= height && width <= maxSize / sizeof(Color) &&
                stride >= width * sizeof(Color) && stride <= maxSize / h;
     }
-    void put(int x, int y, Color color) const noexcept {
-        std::memcpy(data + std::size_t(y) * stride + std::size_t(x) * sizeof(Color),
-                    &color, sizeof(color));
-    }
+    Byte* row(int y) const noexcept { return data + std::size_t(y) * stride; }
 };
 
 class Image {
@@ -213,43 +214,62 @@ public:
             !dst.holds(w, h)) return false;
         const Frame& f = frames[number];
         const std::size_t limit = indexCount(f);
-        if (capacity < limit || !f.palette.size) return false;
+        const unsigned colorCount = f.localPalette.size ? f.localPalette.size
+                                                        : static_cast<unsigned>(globalColors.size());
+        if (capacity < limit || !colorCount) return false;
 
         if (f.clearBefore) {
             const Rect r = number == 0 ? Rect{0, 0, screenW, screenH} : frames[number - 1].rect;
-            int right = std::min(screenW, r.x + r.w) / sample;
-            int bottom = std::min(screenH, r.y + r.h) / sample;
-            Color bg = background.load(std::memory_order_relaxed);
-            for (int y = r.y / sample; y < bottom; ++y)
-                for (int x = r.x / sample; x < right; ++x)
-                    dst.put(x, y, bg);
+            const int left = r.x / sample, right = std::min(screenW, r.x + r.w) / sample;
+            const int bottom = std::min(screenH, r.y + r.h) / sample;
+            const Color bg = background.load(std::memory_order_relaxed);
+            if (left < right) {
+                for (int y = r.y / sample; y < bottom; ++y) {
+                    Byte* row = dst.row(y);
+                    for (int x = left; x < right; ++x)
+                        std::memcpy(row + std::size_t(x) * sizeof(Color), &bg, sizeof(Color));
+                }
+            }
         }
 
         const Rect& r = f.rect;
         const int bottom = std::min(screenH, r.y + r.h);
         const int right = std::min(screenW, r.x + r.w);
         if (r.y >= bottom || r.x >= right) return true;
-        std::array<Color, 256> colors;
-        for (unsigned i = 0; i < f.palette.size; ++i)
-            colors[i] = paletteColor(f.palette, i);
+        std::array<Color, 256> localColors;
+        const Color* colors = globalColors.data();
+        if (f.localPalette.size) {
+            expandPalette(f.localPalette, localColors.data());
+            colors = localColors.data();
+        }
 
         // Decode left the rows in file order. The native loop also caps *encoded*
         // rows by the clipped height; that matters for interlaced, overhanging frames.
         std::size_t src = 0;
         int rowsLeft = bottom - r.y;
         const int mask = sample - 1;
+        // Coordinates refer to complete sample cells on the logical screen.
+        const int firstIndex = (r.x | mask) - r.x;
+        const std::size_t leftBytes = std::size_t(r.x / sample) * sizeof(Color);
+        const int transparent = f.control.transparent;
+        const bool opaqueFull = sample == 1 && transparent < 0 && colorCount == 256;
         auto pass = [&](int start, int step) {
             for (int row = start; row < r.h && rowsLeft && src < limit; row += step) {
                 int y = r.y + row;
                 if (y < bottom && (y & mask) == mask) {
-                    int rowBytes = static_cast<int>(std::min<std::size_t>(r.w, limit - src));
-                    int endX = std::min(right, r.x + rowBytes);
-                    // Take the bottom-right sample in each complete cell of the screen.
-                    int x = r.x | mask;
-                    for (int column = r.x / sample; x < endX; x += sample, ++column) {
-                        unsigned i = indices[src + (x - r.x)];
-                        if (int(i) != f.control.transparent && i < f.palette.size)
-                            dst.put(column, y / sample, colors[i]);
+                    const int n = static_cast<int>(std::min<std::size_t>(right - r.x, limit - src));
+                    Byte* out = dst.row(y / sample) + leftBytes;
+                    const Byte* in = indices + src;
+                    if (opaqueFull) {
+                        // An 8-bit index always addresses a full 256-color table.
+                        for (int x = 0; x < n; ++x, out += sizeof(Color))
+                            std::memcpy(out, &colors[in[x]], sizeof(Color));
+                    } else {
+                        for (int x = firstIndex; x < n; x += sample, out += sizeof(Color)) {
+                            const unsigned i = in[x];
+                            if (int(i) != transparent && i < colorCount)
+                                std::memcpy(out, &colors[i], sizeof(Color));
+                        }
                     }
                 }
                 src += r.w;
@@ -277,15 +297,17 @@ private:
         return std::min(std::size_t(f.rect.w) * f.rect.h, std::size_t(screenW) * screenH);
     }
     static bool readPalette(Cursor& cur, Byte flags, Palette& table) noexcept {
-        if (!(flags & 0x80)) return true; // keep the global table for this frame
-        table = {cur.offset(), 2u << (flags & 7)};
+        if (!(flags & 0x80)) return true;
+        table = {cur.fileOffset(), 2u << (flags & 7)};
         return cur.take(3u * table.size) != nullptr;
     }
-    Color paletteColor(Palette p, unsigned index) const noexcept {
-        const Byte* rgb = bytes.data() + p.offset + 3 * index;
-        Color red = rgb[0], green = rgb[1], blue = rgb[2];
-        return 0xff000000u | (green << 8) |
-               (bitmapOrder ? ((blue << 16) | red) : ((red << 16) | blue));
+    void expandPalette(Palette p, Color* out) const noexcept {
+        const Byte* rgb = bytes.data() + p.offset;
+        for (unsigned i = 0; i < p.size; ++i, rgb += 3) {
+            Color red = rgb[0], green = rgb[1], blue = rgb[2];
+            out[i] = 0xff000000u | (green << 8) |
+                     (bitmapOrder ? ((blue << 16) | red) : ((red << 16) | blue));
+        }
     }
     static bool extension(Cursor& cur, Control& ctl) noexcept {
         int label = cur.byte();
@@ -310,7 +332,9 @@ private:
         Cursor cur(bytes, 13);
         Palette global;
         if (!readPalette(cur, bytes[10], global)) return false;
-        if (bytes[11] < global.size) setBackground(paletteColor(global, bytes[11]));
+        globalColors.resize(global.size);
+        expandPalette(global, globalColors.data());
+        if (bytes[11] < global.size) setBackground(globalColors[bytes[11]]);
         Control control;
         bool clearNext = true;
         for (;;) {
@@ -327,11 +351,10 @@ private:
             f.rect = {int(le16(desc)), int(le16(desc + 2)), int(le16(desc + 4)), int(le16(desc + 6))};
             if (!f.rect.w || !f.rect.h) break;
             f.interlaced = (desc[8] & 0x40) != 0;
-            f.palette = global;
-            if (!readPalette(cur, desc[8], f.palette)) break;
-            f.dataBegin = cur.offset(); // includes the minimum code size
+            if (!readPalette(cur, desc[8], f.localPalette)) break;
+            f.dataBegin = cur.fileOffset(); // includes the minimum code size
             if (cur.byte() < 0 || !cur.skipBlocks()) break;
-            f.dataEnd = cur.offset();   // just past this frame's terminator
+            f.dataEnd = cur.fileOffset();   // just past this frame's terminator
             f.control = control;
             // Look back past disposal=3, but when clearing use the *immediately*
             // preceding rectangle. There is no saved "restore previous" bitmap.
@@ -348,6 +371,7 @@ private:
     const std::vector<Byte> bytes;
     const bool bitmapOrder;
     const int screenW, screenH;
+    std::vector<Color> globalColors; // expanded once, immutable after open
     std::vector<Frame> frames;
     std::uint32_t totalMs = 0;
     std::atomic<Color> background{0};

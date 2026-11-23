@@ -10,7 +10,8 @@ NATIVE = ROOT/"docs/analysis/native"
 
 def main():
     files = {ROOT/"app/src/main/smali/com/alensw/jni/JniUtils.smali",
-             ROOT/"reference/java/com/alensw/jni/JniUtils.java"}
+             ROOT/"reference/java/com/alensw/jni/JniUtils.java",
+             ROOT/"docs/PUBLIC-SOURCES-AND-ARM64.md"}
     suffixes = {".md", ".py", ".cpp", ".hpp", ".java", ".mk", ".map", ".json", ".tsv"}
     for p in HERE.rglob("*"):
         if {"build", "__pycache__"}.intersection(p.relative_to(HERE).parts):
@@ -31,7 +32,8 @@ def main():
             "# libqpicjni156 — standalone library recovery\n\n"
             "From this directory:\n\n"
             "- Recreate the original 32-bit ELF files: `python native-recovered/exact/rebuild.py`.\n"
-            "- Compile the C++ JNI libraries: `python native-recovered/build_android.py --ndk <NDK-r16b>`.\n"
+            "- Compile the original 32-bit ABIs: `python native-recovered/build_android.py --ndk <NDK-r16b>`.\n"
+            "- Build the optimized arm64 port: `python native-recovered/build_android.py --abis arm64-v8a --ndk <NDK-r28+>`.\n"
             "- Sources, Android comparison instructions and measured results: "
             "[native-recovered/README.md](native-recovered/README.md) and "
             "[VERIFICATION.md](native-recovered/VERIFICATION.md).\n\n"

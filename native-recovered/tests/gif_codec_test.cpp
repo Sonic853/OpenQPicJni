@@ -223,6 +223,59 @@ void boundedEdges() {
           "short opaque decode leaves the unused part of caller's buffer alone");
 }
 
+void paletteSwitches() {
+    Bytes global(256 * 3), local(256 * 3);
+    auto set = [](Bytes& p, int i, Byte r, Byte g, Byte b) {
+        p[3*i] = r; p[3*i+1] = g; p[3*i+2] = b;
+    };
+    set(global, 17, 10,20,30); set(global, 255, 0x10,0x20,0xa0);
+    set(global, 7, 0x24,0x79,0xba); set(local, 7, 0x33,0x55,0x77);
+    Bytes file = header(6, 3, global, 17);
+    frame(file, {1,1,4,1}, literals({0,0,0,255}, 8)); // full opaque table, nonzero origin
+    gce(file, 10, 1, 255);
+    frame(file, {3,1,2,1}, literals({7,255}, 8), local);
+    frame(file, {4,1,3,1}, literals({7,255,0}, 8)); // global again, clipped on the right
+    auto gif = Image::open(std::move(file), false);
+    check(gif && gif->count() == 3, "palette switching index");
+    constexpr unsigned stride = 27; // deliberately unaligned rows and non-pixel padding
+    Bytes bytes(2 + 3*stride, 0xa5), expected = bytes, decoded(18);
+    Surface surface{bytes.data()+1, 6, 3, stride};
+    auto expectPixel = [&](int x, int y, Color c) {
+        std::memcpy(expected.data()+1+y*stride+4*x, &c, 4);
+    };
+    for (int y = 0; y < 3; ++y) for (int x = 0; x < 6; ++x) expectPixel(x,y,0xff0a141e);
+    for (int n = 0; n < 3; ++n) {
+        if (!n) {
+            for (int x = 1; x <= 3; ++x) expectPixel(x,1,0xff000000);
+            expectPixel(4,1,0xff1020a0);
+        } else if (n == 1) {
+            expectPixel(3,1,0xff335577); // index 255 must leave x=4 untouched
+        } else {
+            expectPixel(4,1,0xff2479ba); expectPixel(5,1,0xff1020a0);
+        }
+        check(gif->decode(n, decoded.data(), decoded.size()) == 100 &&
+              gif->draw(n, decoded.data(), decoded.size(), surface, 1) && bytes == expected,
+              "global/local/global with full palette, clipping, transparency and padded stride");
+    }
+
+    const Bytes two{17,34,51, 68,85,102};
+    file = header(3, 1, {}, 0);
+    frame(file, {0,0,3,1}, literals({0,1,0}), two);
+    frame(file, {0,0,3,1}, literals({0,0,0}));       // neither global nor local table
+    frame(file, {0,0,3,1}, literals({2,0,3}), two);  // invalid indices on either side
+    gif = Image::open(std::move(file), false);
+    std::array<Color, 3> pixels{};
+    surface = {reinterpret_cast<Byte*>(pixels.data()), 3, 1, 12};
+    auto draw = [&](int i) {
+        check(gif && gif->decode(i, decoded.data(), decoded.size()) == 100, "two-color frame decode");
+        return gif->draw(i, decoded.data(), decoded.size(), surface, 1);
+    };
+    constexpr Color a = 0xff112233, b = 0xff445566;
+    check(draw(0) && pixels == std::array<Color, 3>{a,b,a}, "local-only palette");
+    check(!draw(1) && pixels == std::array<Color, 3>{a,b,a}, "missing table must not reuse prior local table");
+    check(draw(2) && pixels == std::array<Color, 3>{a,a,a}, "out-of-table indices preserve canvas");
+}
+
 void referencePixels(const char* imagePath, const char* rgbPath) {
     auto read = [](const char* path) -> Bytes {
         std::ifstream stream(path, std::ios::binary);
@@ -257,6 +310,7 @@ int main(int argc, char** argv) {
     animation(true);
     interlace();
     boundedEdges();
+    paletteSwitches();
     std::puts("GIF codec: dictionary, frame indexing, both color orders, canvas and bounds passed");
     if (argc == 3) referencePixels(argv[1], argv[2]);
 }
