@@ -8,6 +8,7 @@
 #include <cstring>
 #include <limits>
 #include <memory>
+#include <mutex>
 #include <utility>
 #include <vector>
 
@@ -50,12 +51,19 @@ public:
         return p ? *p : -1;
     }
     // GetSubBlocksLen in both ABIs requires at least one nonempty sub-block.
-    bool skipBlocks() noexcept {
+    bool skipBlocks(int* repeats = nullptr) noexcept {
         bool any = false;
         for (;;) {
             int n = byte();
             if (n == 0) return any;
-            if (n < 0 || !take(static_cast<unsigned>(n))) return false;
+            if (n < 0) return false;
+            const Byte* block = take(static_cast<unsigned>(n));
+            if (!block) return false;
+            if (repeats && n == 3 && block[0] == 1) {
+                const int count = le16(block + 1);
+                *repeats = count == 0 ? -1 : count;
+                repeats = nullptr;
+            }
             any = true;
         }
     }
@@ -157,7 +165,7 @@ struct Frame {
     Control control;
     Palette localPalette; // size zero selects the image's shared global table
     FileOffset dataBegin = 0, dataEnd = 0;
-    bool interlaced = false, clearBefore = false;
+    bool interlaced = false;
 };
 static_assert(sizeof(Frame) <= 48, "keep the frame index compact on 64-bit hosts");
 
@@ -185,8 +193,11 @@ public:
     int width() const noexcept { return screenW; }
     int height() const noexcept { return screenH; }
     int count() const noexcept { return static_cast<int>(frames.size()); }
+    int repeatCount() const noexcept { return repeats; }
     std::uint32_t duration() const noexcept { return totalMs; }
     void setBackground(Color c) noexcept { background.store(c, std::memory_order_relaxed); }
+    // One playback canvas per handle. Lock before pinning the destination in JNI.
+    std::mutex drawMutex;
 
     int decode(int number, Byte* out, std::size_t capacity) const noexcept {
         if (number < 0 || number >= count() || !out) return 0;
@@ -208,7 +219,7 @@ public:
     }
 
     bool draw(int number, const Byte* indices, std::size_t capacity,
-              Surface dst, int sample) const noexcept {
+              Surface dst, int sample) noexcept {
         int w, h;
         if (number < 0 || number >= count() || !indices || !sampledSize(sample, w, h) ||
             !dst.holds(w, h)) return false;
@@ -218,19 +229,7 @@ public:
                                                         : static_cast<unsigned>(globalColors.size());
         if (capacity < limit || !colorCount) return false;
 
-        if (f.clearBefore) {
-            const Rect r = number == 0 ? Rect{0, 0, screenW, screenH} : frames[number - 1].rect;
-            const int left = r.x / sample, right = std::min(screenW, r.x + r.w) / sample;
-            const int bottom = std::min(screenH, r.y + r.h) / sample;
-            const Color bg = background.load(std::memory_order_relaxed);
-            if (left < right) {
-                for (int y = r.y / sample; y < bottom; ++y) {
-                    Byte* row = dst.row(y);
-                    for (int x = left; x < right; ++x)
-                        std::memcpy(row + std::size_t(x) * sizeof(Color), &bg, sizeof(Color));
-                }
-            }
-        }
+        if (!prepareCanvas(number, dst, sample)) return false;
 
         const Rect& r = f.rect;
         const int bottom = std::min(screenH, r.y + r.h);
@@ -296,6 +295,59 @@ private:
     std::size_t indexCount(const Frame& f) const noexcept {
         return std::min(std::size_t(f.rect.w) * f.rect.h, std::size_t(screenW) * screenH);
     }
+    Rect sampledRect(const Rect& r, int sample) const noexcept {
+        const int left = std::min(screenW, r.x) / sample;
+        const int top = std::min(screenH, r.y) / sample;
+        return {left, top, std::min(screenW, r.x + r.w) / sample - left,
+                std::min(screenH, r.y + r.h) / sample - top};
+    }
+    void clear(Surface dst, const Rect& r) const noexcept {
+        const Color bg = background.load(std::memory_order_relaxed);
+        for (int y = r.y; y < r.y + r.h; ++y) {
+            Byte* row = dst.row(y);
+            for (int x = r.x; x < r.x + r.w; ++x)
+                std::memcpy(row + std::size_t(x) * sizeof(Color), &bg, sizeof(Color));
+        }
+    }
+    bool prepareCanvas(int number, Surface dst, int sample) noexcept {
+        const Rect next = frames[number].control.disposal == 3
+                ? sampledRect(frames[number].rect, sample) : Rect{};
+        const std::size_t pixels = std::size_t(next.w) * next.h;
+        try {
+            // Reserve before changing the caller's canvas or discarding a prior snapshot.
+            savedPixels.reserve(pixels);
+        } catch (const std::bad_alloc&) {
+            return false;
+        }
+
+        if (number == 0) {
+            clear(dst, {0, 0, screenW / sample, screenH / sample});
+        } else {
+            const Frame& previous = frames[number - 1];
+            if (previous.control.disposal == 2) {
+                clear(dst, sampledRect(previous.rect, sample));
+            } else if (previous.control.disposal == 3 && lastFrame == number - 1 && lastSample == sample) {
+                for (int row = 0; row < savedRect.h && savedRect.w; ++row) {
+                    std::memcpy(dst.row(savedRect.y + row) + std::size_t(savedRect.x) * sizeof(Color),
+                                savedPixels.data() + std::size_t(row) * savedRect.w,
+                                std::size_t(savedRect.w) * sizeof(Color));
+                }
+            }
+        }
+
+        if (number == 0 || lastFrame != number || lastSample != sample) {
+            savedPixels.resize(pixels);
+            for (int row = 0; row < next.h && next.w; ++row) {
+                std::memcpy(savedPixels.data() + std::size_t(row) * next.w,
+                            dst.row(next.y + row) + std::size_t(next.x) * sizeof(Color),
+                            std::size_t(next.w) * sizeof(Color));
+            }
+            savedRect = next;
+        }
+        lastFrame = number;
+        lastSample = sample;
+        return true;
+    }
     static bool readPalette(Cursor& cur, Byte flags, Palette& table) noexcept {
         if (!(flags & 0x80)) return true;
         table = {cur.fileOffset(), 2u << (flags & 7)};
@@ -309,7 +361,7 @@ private:
                      (bitmapOrder ? ((blue << 16) | red) : ((red << 16) | blue));
         }
     }
-    static bool extension(Cursor& cur, Control& ctl) noexcept {
+    bool extension(Cursor& cur, Control& ctl) noexcept {
         int label = cur.byte();
         if (label == 0xf9) {
             const Byte* gce = cur.take(6); // size, packed, delay LE, transparent index, terminator
@@ -320,13 +372,16 @@ private:
             ctl.transparent = (gce[1] & 1) ? gce[4] : -1;
             return true;
         }
-        if (label == 0xff || label == 0x01) { // application / plain text
-            int n = label == 0xff ? 11 : 12;
-            if (cur.byte() != n || !cur.take(n)) return false;
-        } else if (label != 0xfe) { // comment
-            return false;
+        if (label == 0xff) {
+            if (cur.byte() != 11) return false;
+            const Byte* app = cur.take(11);
+            if (!app) return false;
+            const bool loop = !std::memcmp(app, "NETSCAPE2.0", 11) ||
+                              !std::memcmp(app, "ANIMEXTS1.0", 11);
+            return cur.skipBlocks(loop ? &repeats : nullptr);
         }
-        return cur.skipBlocks();
+        if (label == 0x01 && (cur.byte() != 12 || !cur.take(12))) return false;
+        return (label == 0x01 || label == 0xfe) && cur.skipBlocks();
     }
     bool index() {
         Cursor cur(bytes, 13);
@@ -336,7 +391,6 @@ private:
         expandPalette(global, globalColors.data());
         if (bytes[11] < global.size) setBackground(globalColors[bytes[11]]);
         Control control;
-        bool clearNext = true;
         for (;;) {
             int tag = cur.byte();
             if (tag == 0x3b) continue; // the native indexer advances one byte on the trailer
@@ -356,10 +410,6 @@ private:
             if (cur.byte() < 0 || !cur.skipBlocks()) break;
             f.dataEnd = cur.fileOffset();   // just past this frame's terminator
             f.control = control;
-            // Look back past disposal=3, but when clearing use the *immediately*
-            // preceding rectangle. There is no saved "restore previous" bitmap.
-            f.clearBefore = clearNext;
-            if (control.disposal != 3) clearNext = control.disposal == 2;
             if (frames.size() == maxFrames) return false;
             frames.push_back(f);
             totalMs += static_cast<std::uint32_t>(control.delay);
@@ -374,7 +424,12 @@ private:
     std::vector<Color> globalColors; // expanded once, immutable after open
     std::vector<Frame> frames;
     std::uint32_t totalMs = 0;
+    int repeats = 0; // Extra passes after the initial one; -1 is infinite.
     std::atomic<Color> background{0};
+    int lastFrame = -1;
+    int lastSample = 0;
+    Rect savedRect;
+    std::vector<Color> savedPixels;
 };
 
 } // namespace qpic::gif

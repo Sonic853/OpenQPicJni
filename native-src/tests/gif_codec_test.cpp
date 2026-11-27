@@ -135,7 +135,7 @@ void animation(bool bitmap) {
     file.push_back(0x3b);
     auto gif = Image::open(std::move(file), bitmap);
     check(gif && gif->width() == 4 && gif->height() == 2 && gif->count() == 6 &&
-          gif->duration() == 490, "container index, extension skipping and total duration");
+          gif->duration() == 490 && gif->repeatCount() == 5, "container index, duration and loop extension");
 
     const Color K = 0xff000000, C = 0x793412cd; // pass-through background even in Bitmap mode
     const Color R = bitmap ? 0xff0302b4 : 0xffb40203;
@@ -153,11 +153,27 @@ void animation(bool bitmap) {
     draw(0, 100, {R,B,B,B, B,B,B,B});
     gif->setBackground(C);
     draw(1, 70,  {C,L,B,B, B,B,B,B}); // disposal 2 clears frame 0; local palette + transparent hole
-    draw(2, 20,  {C,C,B,B, B,C,B,G}); // skip disposal 3, but clear frame 1's rectangle
-    draw(3, 100, {C,C,K,B, B,C,B,C}); // skip both disposal-3 frames; clear frame 2
-    draw(4, 100, {C,C,K,B, R,C,B,C});
-    draw(5, 100, {C,C,K,G, R,C,B,C}); // frame 4's red remains: no "restore previous" snapshot
+    draw(2, 20,  {C,C,B,B, B,B,B,G}); // restore frame 1's original pixels, including row 1
+    draw(3, 100, {C,C,K,B, B,B,B,B}); // restore the second consecutive disposal-3 frame
+    draw(4, 100, {C,C,K,B, R,B,B,B});
+    draw(5, 100, {C,C,K,G, B,B,B,B}); // restore frame 4 to the pixels from before it was drawn
     draw(0, 100, {R,C,C,C, C,C,C,C}); // starting a new loop clears the whole canvas
+}
+
+void repeatCounts() {
+    for (int repeats : {-1, 0, 1, 65535}) {
+        Bytes file = header(2, 1, {1,1,1, 2,2,2}, 0);
+        if (repeats >= 0) {
+            add(file, {0x21,0xff,11,'A','N','I','M','E','X','T','S','1','.','0',3,1});
+            u16(file, repeats);
+            file.push_back(0);
+        }
+        frame(file, {0,0,2,1}, literals({1,0}));
+        file.push_back(0x3b);
+        auto gif = Image::open(std::move(file), false);
+        const int expected = repeats < 0 ? 0 : (repeats == 0 ? -1 : repeats);
+        check(gif && gif->repeatCount() == expected, "no loop, infinite and finite repeats");
+    }
 }
 
 void interlace() {
@@ -308,6 +324,7 @@ int main(int argc, char** argv) {
     dictionary();
     animation(false);
     animation(true);
+    repeatCounts();
     interlace();
     boundedEdges();
     paletteSwitches();

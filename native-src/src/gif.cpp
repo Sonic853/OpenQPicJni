@@ -1,11 +1,9 @@
 #include "qpic_jni.hpp"
 #include "gif_codec.hpp"
+#include "image_io.hpp"
 
-#include <cerrno>
 #include <dlfcn.h>
 #include <new>
-#include <sys/stat.h>
-#include <unistd.h>
 
 #ifdef __ANDROID__
 #include <android/bitmap.h>
@@ -26,43 +24,19 @@ struct IndexBuffer {
 qpic::Handles<Image> images;
 qpic::Handles<IndexBuffer> buffers;
 
-bool readAt(int fd, Byte* dest, std::size_t size, std::size_t offset) {
-    while (size) {
-        ssize_t n = ::pread(fd, dest, size, static_cast<off_t>(offset));
-        if (n < 0 && errno == EINTR) continue;
-        if (n <= 0) return false;
-        std::size_t used = static_cast<std::size_t>(n);
-        dest += used;
-        offset += used;
-        size -= used;
-    }
-    return true;
-}
-
-off_t fileLength(int fd) {
-    struct stat st{};
-    if (fd < 0 || ::fstat(fd, &st) != 0) return -1;
-    if (st.st_size > 0 || S_ISREG(st.st_mode)) return st.st_size;
-    // Some provider descriptors support seeking but don't advertise st_size.
-    off_t pos = ::lseek(fd, 0, SEEK_CUR);
-    if (pos < 0) return -1;
-    off_t length = ::lseek(fd, 0, SEEK_END);
-    return ::lseek(fd, pos, SEEK_SET) == pos ? length : -1;
-}
-
 // The original maps the entire file starting at byte zero and restores the fd
 // position. A bounded snapshot gives the same lifetime after close(fd); on
 // regular files pread leaves even a shared open-file-description undisturbed.
 std::shared_ptr<Image> openFd(int fd, bool bitmapOrder) {
-    off_t length = fileLength(fd);
+    off_t length = qpic::fileLength(fd);
     Byte header[13];
     if (length < static_cast<off_t>(sizeof(header)) ||
         static_cast<std::uint64_t>(length) > qpic::gif::maxFileBytes ||
-        !readAt(fd, header, sizeof(header), 0) || !qpic::gif::validHeader(header, sizeof(header)))
+        !qpic::readAt(fd, header, sizeof(header), 0) || !qpic::gif::validHeader(header, sizeof(header)))
         return {};
     std::vector<Byte> data(static_cast<std::size_t>(length));
     std::memcpy(data.data(), header, sizeof(header));
-    if (!readAt(fd, data.data() + sizeof(header), data.size() - sizeof(header), sizeof(header)))
+    if (!qpic::readAt(fd, data.data() + sizeof(header), data.size() - sizeof(header), sizeof(header)))
         return {};
     return Image::open(std::move(data), bitmapOrder);
 }
@@ -153,6 +127,11 @@ extern "C" JNIEXPORT jint JNICALL QPIC(gifGetFrameCount)(JNIEnv*, jclass, jint i
     return image ? image->count() : 0;
 }
 
+extern "C" JNIEXPORT jint JNICALL QPIC(gifGetRepeatCount)(JNIEnv*, jclass, jint id) {
+    auto image = images.get(id);
+    return image ? image->repeatCount() : 0;
+}
+
 extern "C" JNIEXPORT jint JNICALL QPIC(gifGetDuration)(JNIEnv*, jclass, jint id) {
     auto image = images.get(id);
     return image ? static_cast<jint>(image->duration()) : 0;
@@ -180,6 +159,7 @@ extern "C" JNIEXPORT jboolean JNICALL QPIC(gifDrawFrame2)(JNIEnv* env, jclass, j
         !image->sampledSize(sample, w, h) || std::int64_t(w) * h > env->GetArrayLength(pixels))
         return JNI_FALSE;
     std::lock_guard<std::mutex> guard(buffer->mutex);
+    std::lock_guard<std::mutex> drawGuard(image->drawMutex);
     void* data = env->GetPrimitiveArrayCritical(pixels, nullptr);
     if (!data) return JNI_FALSE;
     Surface dst{static_cast<Byte*>(data), std::size_t(w), std::size_t(h), std::size_t(w) * sizeof(jint)};
@@ -199,6 +179,7 @@ extern "C" JNIEXPORT jboolean JNICALL QPIC(gifDrawFrame)(JNIEnv* env, jclass, ji
         return JNI_FALSE;
     int sample = static_cast<int>(static_cast<unsigned>(image->width()) / info.width);
     std::lock_guard<std::mutex> guard(buffer->mutex);
+    std::lock_guard<std::mutex> drawGuard(image->drawMutex);
     void* data = nullptr;
     if (api.lock(env, bitmap, &data) != 0) return JNI_FALSE;
     Surface dst{static_cast<Byte*>(data), info.width, info.height, info.stride};

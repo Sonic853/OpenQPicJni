@@ -38,7 +38,8 @@ def expected_methods():
     declared = re.findall(r"^\.method [^\r\n]*\bnative (\w+)\(", smali.read_text("utf-8"), re.M)
     if len(set(declared)) != 32 or len(declared) != 32:
         raise ValueError(f"unexpected native declarations in {smali}")
-    return {PREFIX + n for n in [*declared, "fuCopyFile", "fuSocketPair"]}
+    return {PREFIX + n for n in [*declared, "fuCopyFile", "fuSocketPair", "gifGetRepeatCount",
+                                 "apngHasAnimation", "apngOpenFD", "apngReadFrame", "apngClose"]}
 
 
 def exported_jni(elf):
@@ -118,7 +119,7 @@ def main():
         "android_api": 23,
         "source_basis": ["armeabi", "x86"], "artifacts": artifacts}, indent=2) + "\n", "utf-8")
     for abi, lib in artifacts.items():
-        print(f"{abi}: {lib['bytes']} bytes, 34 JNI exports, SHA-256 {lib['sha256']}")
+        print(f"{abi}: {lib['bytes']} bytes, {len(methods)} JNI exports, SHA-256 {lib['sha256']}")
 
 
 if __name__ == "__main__":
